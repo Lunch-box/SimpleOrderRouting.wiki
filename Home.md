@@ -1,6 +1,6 @@
 # The 'SOR' #LunchBox project
 
-Is a prototype of a Smart Order Routing (financial system). The opportunity for a mob of Lunch-boxers, to explore various technical approaches in reactive programming ([Sequencer](https://dupdob.wordpress.com/tag/sequencer/) [as presented at DEVOXX](https://dupdob.wordpress.com/2014/08/19/our-devoxx-2014-talk/), [LMAX Disruptor](http://lmax-exchange.github.io/disruptor/), ...), but also probably Event sourcing, Hexagonal Architecture, etc.
+Is a prototype of a Smart Order Routing (financial system). The opportunity for a mob of Lunch-boxers, to explore various technical approaches in reactive programming ([Sequencer](https://dupdob.wordpress.com/tag/sequencer/) as [presented at DEVOXX](https://dupdob.wordpress.com/2014/08/19/our-devoxx-2014-talk/), [LMAX Disruptor](http://lmax-exchange.github.io/disruptor/), ...), but also probably Event sourcing, Hexagonal Architecture, etc.
 
 This wiki hosts all information about this project, but mostly the result of our iterative __domain distillation__ (see. DDD).
 
