@@ -18,10 +18,10 @@ The analysis criteria will be __readability & maintainability on one hand__, and
 Yes. This spike is done iteratively at noon (we are all currently working for the same corporate & investment bank in Paris), where we work with sandwiches, following the __[Mob Programming](http://mobprogramming.org/)__ style.
 
 The mob programmers are (alphabetical order):
- + __Ozgur DEVELIOGLU ([@Zgurrr](https://twitter.com/Zgurrr))__
- + __Cyrille DUPUYDAUBY ([@Cyrdup](https://twitter.com/Cyrdup))__
- + __Tomasz JASKULA ([@tjaskula](https://twitter.com/tjaskula))__
- + __Thomas PIERRAIN ([@tpierrain](https://twitter.com/tpierrain))__
+ + __Ozgur DEVELIOGLU ([@Zgurrr](https://twitter.com/Zgurrr))__: developer, but also domain expert
+ + __Cyrille DUPUYDAUBY ([@Cyrdup](https://twitter.com/Cyrdup))__: developer, but also domain expert
+ + __Tomasz JASKULA ([@tjaskula](https://twitter.com/tjaskula))__: developer
+ + __Thomas PIERRAIN ([@tpierrain](https://twitter.com/tpierrain))__: developer
 
 Disclaimer
 ----------
