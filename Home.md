@@ -3,7 +3,7 @@
 Is a prototype of a Smart Order Routing (financial system). The opportunity for a mob of Lunch-boxers, to explore various technical approaches in reactive programming (__[Sequencer](https://dupdob.wordpress.com/tag/sequencer/)__ as [presented at DEVOXX](https://dupdob.wordpress.com/2014/08/19/our-devoxx-2014-talk/), __[LMAX Disruptor](http://lmax-exchange.github.io/disruptor/)__, RX, ...), but also probably Event sourcing, Hexagonal Architecture, etc.
 
 This wiki hosts all information about this project, but mostly the result of our iterative __domain distillation__ (see. DDD). In particular:
-+ __[The ubiquitous language](Ubiquitous-Language)__ of the SOR project (including SOR definition)
++ __[The ubiquitous language](Ubiquitous-Language)__ of the project (including SOR definition)
 + The result of our iterative __[Domain Distillation](Domain-distillation)__
 
 - - -
