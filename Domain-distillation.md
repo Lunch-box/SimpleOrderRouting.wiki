@@ -11,7 +11,31 @@ The perfect place to keep an eye on what we learned during our SOR journey.
 ## Various concepts that we must not confused
 1. Investor's intentions / objectives
 1. Execution constraints
+1. Order Execution modalties (e.g. Immediate or Cancel-IOC, Fill or Kill-FOK)
 1. Orders triggering conditions
-1. Execution strategy algorithms
+1. Execution strategy algorithms. E.g. 
+ + WAP: Waited Average Price
+ + T-WAP: execute one million every 5 minutes (cuz I want to execute 1M during the next 2 hours)
+ + V-WAP: volume waited
+
+
+## On the investor-side (e.g. OMS, Hedge enging, ...)
+We have 
++ __[T/P (Take Profit) order](http://www.investopedia.com/terms/t/take-profitorder.asp)__
++ __[Stop Loss order](http://www.investopedia.com/terms/s/stop-lossorder.asp)__
++ __[OCO (One Cancels the Other Order)](http://www.investopedia.com/terms/o/oco.asp)__ : A combination of T/P order and a Stop loss order (but only one will be executed)
++ __Entry order__: A combination of an 'Entry' (limit) order and an OCO order. The OCO order will be executed only if the 'Entry' order is executed.
++ __Entry Loop__: An Entry Order which triggers the same Entry order when the previous has been executed
+
+## On the market-side
+
+## Orders Execution Strategies
+The simplest ones:
+1. __Simple Strategy:__ Targets one market only to execute related order(s)
+1. __Sweep Strategy:__ Targets multiple markets to execute related order(s) - very common on FX
+
+
+
+
 
 
