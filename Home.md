@@ -22,3 +22,7 @@ The mob programmers are (alphabetical order):
  + __Cyrille DUPUYDAUBY ([@Cyrdup](https://twitter.com/Cyrdup))__
  + __Tomasz JASKULA ([@tjaskula](https://twitter.com/tjaskula))__
  + __Thomas PIERRAIN ([@tpierrain](https://twitter.com/tpierrain))__
+
+Disclaimer
+----------
+Since we are doing mob programming, the identity of the commiter is not relevant.
