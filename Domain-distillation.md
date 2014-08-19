@@ -19,7 +19,7 @@ The perfect place to keep an eye on what we learned during our SOR journey.
  + V-WAP: volume waited
 
 
-## On the investor-side (e.g. OMS, Hedge enging, ...)
+## On the investor-side (e.g. OMS, Hedge, ...)
 We have 
 + __[T/P (Take Profit) order](http://www.investopedia.com/terms/t/take-profitorder.asp)__
 + __[Stop Loss order](http://www.investopedia.com/terms/s/stop-lossorder.asp)__
