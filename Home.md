@@ -39,7 +39,7 @@ Yes. This spike is done iteratively at noon (we are all currently working for th
 The mob programmers are (alphabetical order):
  + __Ozgur DEVELIOGLU ([@Zgurrr](https://twitter.com/Zgurrr))__: developer, but also domain expert
  + __Cyrille DUPUYDAUBY ([@Cyrdup](https://twitter.com/Cyrdup))__: developer, but also domain expert
- + __Tomasz JASKULA ([@tjaskula](https://twitter.com/tjaskula))__: developer
+ + __Tomasz JASKULA ([@tjaskula](https://twitter.com/tjaskula))__: developer and F# tweaker
  + __Thomas PIERRAIN ([@tpierrain](https://twitter.com/tpierrain))__: developer
 
 Disclaimer
