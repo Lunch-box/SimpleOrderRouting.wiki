@@ -2,9 +2,17 @@
 
 Is a prototype of a Smart Order Routing (financial system). The opportunity for a mob of Lunch-boxers, to explore various technical approaches in reactive programming (__[Sequencer](https://dupdob.wordpress.com/tag/sequencer/)__ as [presented at DEVOXX](https://dupdob.wordpress.com/2014/08/19/our-devoxx-2014-talk/), __[LMAX Disruptor](http://lmax-exchange.github.io/disruptor/)__, RX, ...), but also probably Event sourcing, Hexagonal Architecture, etc.
 
+<<<<<<< HEAD
 Our exploration will be mostly based on Object Oriented language like C# because it's widely used and known by the .Net developers community. However, there will be a functional version with F# which will focus on highlighting the way of solving issues in a functional way. The choice of architectural approches to solve problems might slightly be different. Let see what the future will bring...
 
 This wiki hosts all information about this project, but mostly the result of our iterative __domain distillation__ (see. DDD).
+=======
+This wiki hosts all information about this project, but mostly the result of our iterative __domain distillation__ (see. DDD). In particular:
++ __[The ubiquitous language](Ubiquitous-Language)__ of the project (including SOR definition)
++ The result of our iterative __[Domain Distillation](Domain-distillation)__
+
+- - -
+>>>>>>> 1ecc7fc64c06793906180fd449e3f5bf0e3580aa
 
 ##What's the point with this spike project?
 
