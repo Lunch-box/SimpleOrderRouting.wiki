@@ -11,7 +11,7 @@ The perfect place to keep an eye on what we learned during our SOR journey.
 ## Various concepts that we must not confused
 1. Investor's intentions / objectives
 1. Execution constraints
-1. Order Execution modalties (e.g. Immediate or Cancel-IOC, Fill or Kill-FOK)
+1. Order Execution modalities (e.g. Immediate or Cancel-IOC, Fill or Kill-FOK)
 1. Orders triggering conditions
 1. Execution strategy algorithms. E.g. 
  + WAP: Waited Average Price
@@ -28,14 +28,24 @@ We have
 + __Entry Loop__: An Entry Order which triggers the same Entry order when the previous has been executed
 
 ## On the market-side
+The SOR will mainly set __Limit Orders__ (indicating the price), with various modalities such as [Immediate Or Cancel-IOC](http://www.investopedia.com/terms/i/immediateorcancel.asp), or - [Good 'till Cancel-GTC](http://www.investopedia.com/terms/g/gtc.asp)
+
+A Limit Order is usually defined by:
++ A quantity
++ A price
++ The Instrument
++ The modalities (Running, ImmediateOrCancel?)
+
+__Important for SOR:__ the investor-side lifecycle must be different from the market-side lifecycles (retry and Co).
 
 ## Orders Execution Strategies
 The simplest ones:
 1. __Simple Strategy:__ Targets one market only to execute related order(s)
 1. __Sweep Strategy:__ Targets multiple markets to execute related order(s) - very common on FX
 
+## About Risk
+Important: the SOR must follow the risk related constraints chosen by the investor (that must be asked by the broker). e.g. Will you only accept full or partial execution?
 
-
-
-
+## On FX
+There are various kind of liquity providers (cummulatives or independant) and as usual: tons of per-market specificities (e.g. Reuters only accept 1M minimum etc.)
 
