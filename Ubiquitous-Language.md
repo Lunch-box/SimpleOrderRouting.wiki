@@ -1,8 +1,5 @@
 # Ubiquitous Language
 
-Ubiquitous language
-===================
-
 Definitions:
 ------------
 
