@@ -15,7 +15,7 @@ By the way, we just pick one of the most complicated financial system to impleme
 The analysis criteria will be __readability & maintainability on one hand__, and __performance (latency/throughput) on the other hand__.
 
 ##A mob thing?
-Yes. This spike is done iteratively at noon, where we work with sandwiches, following the [Mob Programming](http://mobprogramming.org/) style.
+Yes. This spike is done iteratively at noon (we are all currently working for the same corporate & investment bank in Paris), where we work with sandwiches, following the [Mob Programming](http://mobprogramming.org/) style.
 
 The mob programmers are (alphabetical order):
  + __Ozgur DEVELIOGLU ([@Zgurrr](https://twitter.com/Zgurrr))__
