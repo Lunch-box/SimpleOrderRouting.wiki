@@ -17,7 +17,7 @@ Definitions:
  - A __limit order__ is an order to conduct a transaction at a stated price or better. 
  - A __stop order__ is an order to conduct a transaction at the best available price after a certain stated price is reached. 
   - Finally, a __stop-limit order__ is a stop order that becomes a limit order when the stated price (known as the stop price) is reached. 
-*(ref: [the freedictionary.com](http://financial-dictionary.thefreedictionary.com/Order))*
+*(ref: __[the freedictionary.com](http://financial-dictionary.thefreedictionary.com/Order)__)*
 
 - __Order routing:__ is the process by which an order for financial instruments (currencies, securities, commodities, derivatives, futures, options,...) goes from a end user (e.g. trader) to an exchange. An order may go directly to the exchange from the end user, or it may go first to a broker who then routes the order to the exchange.
 
@@ -25,4 +25,4 @@ Definitions:
 
 - A __"Smart" Order Routing (SOR)__ system attempts to improve the efficiency of the trading value chain __by selecting most favourable execution prices among fragmented markets/exchanges__. In other words, the SOR attempts to achieve best execution of trades while minimizing market impact. To do so, the SOR automates the selection of execution venues and methodology in order to assure best execution, systematizes the selection process, and reduce execution costs.
 
-*"It is designed to help firms in an increasingly fragmented market to search for hidden liquidity, find opportunities in dark pools and use algorithms to maximize results without moving the market"* (source: [MarketsWiki](http://marketswiki.com/mwiki/Order_routing))
+*"It is designed to help firms in an increasingly fragmented market to search for hidden liquidity, find opportunities in dark pools and use algorithms to maximize results without moving the market"* (source: __[MarketsWiki](http://marketswiki.com/mwiki/Order_routing)__)
