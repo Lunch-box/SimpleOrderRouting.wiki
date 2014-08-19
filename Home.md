@@ -14,6 +14,23 @@ By the way, we just pick one of the most complicated financial system to impleme
 
 The analysis criteria will be __readability & maintainability on one hand__, and __performance (latency/throughput) on the other hand__.
 
+Our approach
+------------
+Even if this is a spike, we will try to implement it following some principles:
++ __Test Driven__: Every new feature is added following the TDD principles (testing behaviours) __and targeting 100% Test coverage__
++ __[YAGNI](http://en.wikipedia.org/wiki/You_aren't_gonna_need_it)__: following this XP practice, we don't add any functionality until deemed necessary
++ __[Clean Architecture](http://blog.8thlight.com/uncle-bob/2011/11/22/Clean-Architecture.html)__: every architecture choice is motivated, and allows us to defer critical decisions for the project
++ __"Don't guess; measure"__: we stick to this rule in order to avoid any kind of confirmation bias and *Premature optimization* (cause remember: "it's the root of all evil" ;-)
++ __Low ceremony__: we focus on efficiency (to deliver software) in our spike iterations. Normal, if we consider the fact that we work on that project mostly at __Lunch time__ (indeed, __we pair at noon__ to to build stuff).
+
+Our journeys
+------------
++ __Journey0__: Definition of the various contexts related to the SOR (e.g. investors, markets, etc) + APIs related (market-side, investor-side), listing of the SOR responsibilities
+
++ __Journey1__: our goal for this first journey is to familiarize ourselves with the main concepts of SOR, and to implement a first and very simple SOR (mono-threaded, capable to cope with one execution strategy simultaneously, with everything located within the same .dll, etc.)
+
++ __Journey2__: (TBD; but probably to make the SOR vertically scalable, allowing it to cope with multiple execution strategies simultaneously and with a proper performance test harness)
+
 ##A mob thing?
 Yes. This spike is done iteratively at noon (we are all currently working for the same corporate & investment bank in Paris), where we work with sandwiches, following the __[Mob Programming](http://mobprogramming.org/)__ style.
 
