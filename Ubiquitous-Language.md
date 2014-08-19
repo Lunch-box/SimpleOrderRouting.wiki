@@ -25,4 +25,6 @@ Definitions:
 
 - A __"Smart" Order Routing (SOR)__ system attempts to improve the efficiency of the trading value chain __by selecting most favourable execution prices among fragmented markets/exchanges__. In other words, the SOR attempts to achieve best execution of trades while minimizing market impact. To do so, the SOR automates the selection of execution venues and methodology in order to assure best execution, systematizes the selection process, and reduce execution costs.
 
+![SOR](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/SOR-bigPicture.jpg)
+
 *"It is designed to help firms in an increasingly fragmented market to search for hidden liquidity, find opportunities in dark pools and use algorithms to maximize results without moving the market"* (source: __[MarketsWiki](http://marketswiki.com/mwiki/Order_routing)__)
