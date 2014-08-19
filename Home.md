@@ -1,9 +1,24 @@
-# Welcome to the 'Simple Order Routing' web site
+# The 'SOR' #LunchBox project
 
-## Simple Order Routing?
-Is a prototype of a Smart Order Routing (finance). The opportunity for a mob of Lunch-boxers, to explore various technical approaches in reactive programming. 
+Is a prototype of a Smart Order Routing (financial system). The opportunity for a mob of Lunch-boxers, to explore various technical approaches in reactive programming ([Sequencer](https://dupdob.wordpress.com/tag/sequencer/) [as presented at DEVOXX](https://dupdob.wordpress.com/2014/08/19/our-devoxx-2014-talk/), [LMAX Disruptor](http://lmax-exchange.github.io/disruptor/), ...), but also probably Event sourcing, Hexagonal Architecture, etc.
 
-This wiki hosts most of the __domain distillation__ (see. DDD) of the *LunchBox mob* that is working on that spike.
+This wiki hosts all information about this project, but mostly the result of our iterative __domain distillation__ (see. DDD).
 
+##What's the point with this spike project?
 
+Our goal is NOT to implement nor open source SOR (business) algorithms (and thus to be fired by our employer for confidentiality disclosure ;-).
 
+__Our goal is to spike and compare various ways of implementing a reactive application__ with a given level of complexity (various input and output types, latency constrained, ...). 
+
+By the way, we just pick one of the most complicated financial system to implement ;-) => the Smart Order Routing system to illustrate our explorations (with market data, order operations, execution reports, etc).
+
+The analysis criteria will be __readability & maintainability on one hand__, and __performance (latency/throughput) on the other hand__.
+
+##A mob thing?
+Yes. This spike is done iteratively at noon, where we work with sandwiches, following the [Mob Programming](http://mobprogramming.org/) style.
+
+The mob programmers are (alphabetical order):
+ + __Ozgur DEVELIOGLU ([@Zgurrr](https://twitter.com/Zgurrr))__
+ + __Cyrille DUPUYDAUBY ([@Cyrdup](https://twitter.com/Cyrdup))__
+ + __Tomasz JASKULA ([@tjaskula](https://twitter.com/tjaskula))__
+ + __Thomas PIERRAIN ([@tpierrain](https://twitter.com/tpierrain))__
