@@ -10,9 +10,6 @@ This wiki hosts all information about this project, but mostly the result of our
 + __[The ubiquitous language](Ubiquitous-Language)__ of the project (including SOR definition)
 + The result of our iterative __[Domain Distillation](Domain-distillation)__
 
-- - -
->>>>>>> 1ecc7fc64c06793906180fd449e3f5bf0e3580aa
-
 ##What's the point with this spike project?
 
 Our goal is NOT to implement nor open source SOR (business) algorithms (and thus to be fired by our employer for confidentiality disclosure ;-).
