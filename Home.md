@@ -1,8 +1,8 @@
-# The 'SOR' #LunchBox project
+# The SOR #LunchBox project
 
-Is a prototype of a Smart Order Routing (financial system). The opportunity for a mob of Lunch-boxers, to explore various technical approaches in reactive programming (__[Sequencer](https://dupdob.wordpress.com/tag/sequencer/)__ as [presented at DEVOXX](https://dupdob.wordpress.com/2014/08/19/our-devoxx-2014-talk/), __[LMAX Disruptor](http://lmax-exchange.github.io/disruptor/)__, RX, ...), but also probably Event sourcing, Hexagonal Architecture, etc.
+Is a prototype of a Smart Order Routing (financial system). The opportunity for a mob of Lunch-boxers, to explore -at noon- various technical approaches in reactive programming (__[Sequencer](https://dupdob.wordpress.com/tag/sequencer/)__ as [presented at DEVOXX](https://dupdob.wordpress.com/2014/08/19/our-devoxx-2014-talk/), __[LMAX Disruptor](http://lmax-exchange.github.io/disruptor/)__, RX, ...), but also probably Event sourcing, Hexagonal Architecture, etc.
 
-Our exploration will be mostly based on Object Oriented language like C# because it's widely used and known by the .Net developers community. However, there will be a functional version with F# which will focus on highlighting the way of solving issues in a functional way. The choice of architectural approches to solve problems might slightly be different. Let see what the future will bring...
+Our exploration will be mostly based on Object Oriented language like C# because it's widely used and known by the .Net developers community. However, there will be a functional version with F# which will focus on highlighting the way of solving issues in a functional way. The choice of architectural approaches to solve problems might slightly be different. Let see what the future will bring...
 
 This wiki hosts all information about this project, but mostly the result of our iterative __domain distillation__ (see. DDD).
 =======
@@ -31,16 +31,16 @@ Even if this is a spike, we will try to implement it following some principles:
 
 Our journeys
 ------------
-+ __Journey0__: Definition of the various contexts related to the SOR (e.g. investors, markets, etc) + APIs related (market-side, investor-side), listing of the SOR responsibilities
++ __Journey0__: Scoping of the various contexts related to the SOR (e.g. investors, markets, etc) + APIs related (market-side, investor-side), listing of the SOR responsibilities
 
 + __Journey1__: our goal for this first journey is to familiarize ourselves with the main concepts of SOR, and to implement a first and very simple SOR (mono-threaded, capable to cope with one execution strategy simultaneously, with everything located within the same .dll, etc.)
 
 + __Journey2__: (TBD; but probably to make the SOR vertically scalable, allowing it to cope with multiple execution strategies simultaneously and with a proper performance test harness)
 
 ##A mob thing?
-Yes. This spike is done iteratively at noon (we are all currently working for the same corporate & investment bank in Paris), where we work with sandwiches, following the __[Mob Programming](http://mobprogramming.org/)__ style.
+Yes. This spike is done iteratively at noon (we are all working in different teams, but for the same corporate & investment bank in Paris), where we work collectively with sandwiches, following the __[Mob Programming](http://mobprogramming.org/)__ style.
 
-The mob programmers are (alphabetical order):
+The mob programmers are, for now (in alphabetical order):
  + __Ozgur DEVELIOGLU ([@Zgurrr](https://twitter.com/Zgurrr))__: developer, but also domain expert
  + __Cyrille DUPUYDAUBY ([@Cyrdup](https://twitter.com/Cyrdup))__: developer, but also domain expert
  + __Tomasz JASKULA ([@tjaskula](https://twitter.com/tjaskula))__: developer and F# tweaker
