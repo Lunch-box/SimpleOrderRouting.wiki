@@ -1,6 +1,6 @@
 # The SOR #LunchBox project
 
-Is a prototype of a Smart Order Routing (financial system). The opportunity for a mob of Lunch-boxers, to explore -at noon- various technical approaches in reactive programming (__[Sequencer](https://dupdob.wordpress.com/tag/sequencer/)__ as [presented at DEVOXX](https://dupdob.wordpress.com/2014/08/19/our-devoxx-2014-talk/), __[LMAX Disruptor](http://lmax-exchange.github.io/disruptor/)__, RX, ...), but also probably Event sourcing, Hexagonal Architecture, etc.
+Is a prototype of a Smart Order Routing (financial) system. The opportunity for a mob of Lunch-boxers, to explore -at noon- various technical approaches in reactive programming (__[Sequencer](https://dupdob.wordpress.com/tag/sequencer/)__ as [presented at DEVOXX](https://dupdob.wordpress.com/2014/08/19/our-devoxx-2014-talk/), __[LMAX Disruptor](http://lmax-exchange.github.io/disruptor/)__, RX, ...), but probably also Event sourcing, Hexagonal Architecture, etc.
 
 Our exploration will be mostly based on Object Oriented language like C# because it's widely used and known by the .Net developers community. However, there will be a functional version with F# which will focus on highlighting the way of solving issues in a functional way. The choice of architectural approaches to solve problems might slightly be different. Let see what the future will bring...
 
@@ -24,13 +24,16 @@ Our approach
 ------------
 Even if this is a spike, we will try to implement it following some principles:
 + __Test Driven__: Every new feature is added following the TDD principles (testing behaviours) __and targeting 100% Test coverage__
++ __Domain Driven (DDD)__: by using the __[The ubiquitous language](Ubiquitous-Language)__ within our code, distilling the domain iteratively with the domain experts, relying on bounded contexts, etc.
 + __[YAGNI](http://en.wikipedia.org/wiki/You_aren't_gonna_need_it)__: following this XP practice, we don't add any functionality until deemed necessary
 + __[Clean Architecture](http://blog.8thlight.com/uncle-bob/2011/11/22/Clean-Architecture.html)__: every architecture choice is motivated, and allows us to defer critical decisions for the project
 + __"Don't guess; measure"__: we stick to this rule in order to avoid any kind of confirmation bias and *Premature optimization* (cause remember: "it's the root of all evil" ;-)
-+ __Low ceremony__: we focus on efficiency (to deliver software) in our spike iterations. Normal, if we consider the fact that we work on that project mostly at __Lunch time__ (indeed, __we pair at noon__ to to build stuff).
++ __Low ceremony__: we focus on efficiency (to deliver software) in our spike iterations. Normal, if we consider the fact that we work on that project mostly at __Lunch time__ (indeed, __we meet at noon__ to build stuff).
 
 Our journeys
 ------------
+More than just sharing code, we will try to sum up and share our findings during our various journeys.
+
 + ![You are here](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/You-Are-Here.jpg)__Journey0__: Scoping of the various contexts related to the SOR (e.g. investors, markets, etc) + APIs related (market-side, investor-side), listing of the SOR responsibilities
 
 + __Journey1__: our goal for this first journey is to familiarize ourselves with the main concepts of SOR, and to implement a first and very simple SOR (mono-threaded, capable to cope with one execution strategy simultaneously, with everything located within the same .dll, etc.)
@@ -48,4 +51,4 @@ The mob programmers are, for now (in alphabetical order):
 
 Disclaimer
 ----------
-Since we are doing mob programming, the identity of the commiter is not relevant.
+Since we are doing mob programming, the identity of the commiter is not relevant (XP code collective ownership).
