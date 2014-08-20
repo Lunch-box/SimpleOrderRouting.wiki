@@ -11,13 +11,14 @@ Definitions:
 
 - __Trader:__ An investor who makes many trades throughout a trading day, buying and selling securities in order to profit from short-term changes in prices.
 
-- __Order:__ An instruction, especially to a broker, to buy, sell, or conduct some other transaction involving a security or commodity. For example, if a client wishes to buy 100 shares in AT&T, he/she makes an order to a broker to that effect. Orders may take a number of forms:
+- __Order:__ An instruction, especially to a broker, to buy, sell, or conduct some other transaction involving a security or commodity. For example, if a client wishes to buy 100 shares in AT&T, he/she makes an order to a broker to that effect. Orders may take a number of forms. For instance:
 
  - A __market order__ is an order to conduct a transaction at the current market price. 
  - A __limit order__ is an order to conduct a transaction at a stated price or better. 
  - A __stop order__ is an order to conduct a transaction at the best available price after a certain stated price is reached. 
-  - Finally, a __stop-limit order__ is a stop order that becomes a limit order when the stated price (known as the stop price) is reached. 
+  - A __stop-limit order__ is a stop order that becomes a limit order when the stated price (known as the stop price) is reached. 
 *(ref: __[the freedictionary.com](http://financial-dictionary.thefreedictionary.com/Order)__)*
+ - ...
 
 - __Order routing:__ is the process by which an order for financial instruments (currencies, securities, commodities, derivatives, futures, options,...) goes from a end user (e.g. trader) to an exchange. An order may go directly to the exchange from the end user, or it may go first to a broker who then routes the order to the exchange.
 
