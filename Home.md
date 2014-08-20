@@ -43,7 +43,7 @@ More than just sharing code, we will try to sum up and share our findings during
 ##A mob thing?
 Yes, this spike is done in best effort iteratively at noon (we are all working in different teams within the same corporate & investment bank in Paris). We work collectively with sandwiches, but following the __[Mob Programming](http://mobprogramming.org/)__ style.
 
-The mob programmers are, for now (in alphabetical order):
+Sor far, the mob programmers are (in alphabetical order):
  + __Ozgur DEVELIOGLU ([@Zgurrr](https://twitter.com/Zgurrr))__: developer, but also domain expert
  + __Cyrille DUPUYDAUBY ([@Cyrdup](https://twitter.com/Cyrdup))__: developer, but also domain expert
  + __Tomasz JASKULA ([@tjaskula](https://twitter.com/tjaskula))__: developer and F# tweaker
