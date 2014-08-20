@@ -30,6 +30,8 @@ Even if this is a spike, we will try to implement it following some principles:
 + __"Don't guess; measure"__: we stick to this rule in order to avoid any kind of confirmation bias and *Premature optimization* (cause remember: "it's the root of all evil" ;-)
 + __Low ceremony__: we focus on efficiency (to deliver software) in our spike iterations. Normal, if we consider the fact that we work on that project mostly at __Lunch time__ (indeed, __we meet at noon__ to build stuff).
 
+![XP design](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/XPDesign.jpg)
+
 Our journeys
 ------------
 More than just sharing code, we will try to sum up and share our findings during our various journeys.
