@@ -41,7 +41,7 @@ More than just sharing code, we will try to sum up and share our findings during
 + __Journey2__: (TBD; but probably to make the SOR vertically scalable, allowing it to cope with multiple execution strategies simultaneously and with a proper performance test harness)
 
 ##A mob thing?
-Yes. This spike is done iteratively at noon (we are all working in different teams, but for the same corporate & investment bank in Paris), where we work collectively with sandwiches, following the __[Mob Programming](http://mobprogramming.org/)__ style.
+Yes, this spike is done in best effort iteratively at noon (we are all working in different teams within the same corporate & investment bank in Paris). We work collectively with sandwiches, but following the __[Mob Programming](http://mobprogramming.org/)__ style.
 
 The mob programmers are, for now (in alphabetical order):
  + __Ozgur DEVELIOGLU ([@Zgurrr](https://twitter.com/Zgurrr))__: developer, but also domain expert
