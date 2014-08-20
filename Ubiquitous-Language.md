@@ -3,7 +3,7 @@
 Definitions:
 ------------
 
-- __Broker:__  Person who acts as an intermediary between a buyer and seller, usually charging a commission.
+- __Broker:__  Person who acts as an intermediary between a buyer and seller, usually charging a commission. Broker added value is to identify potential counter parties.
 
 - __Exchange:__ A marketplace in which shares, options and futures on stocks, bonds, commodities, and indexes are traded. Traditionally, an exchange has been a physical location for trading securities. Trading is handled, at least in part, by an open outcry or dual auction system.
 
