@@ -15,7 +15,7 @@ Definitions:
 
  - A __market order__ is an order to conduct a transaction at the current market price. 
  - A __limit order__ is an order to conduct a transaction at a stated price or better. 
- - A __stop order__ is an order to conduct a transaction at the best available price after a certain stated price is reached. 
+ - A __stop (loss) order__ is an order to conduct a transaction at the best available price triggered when the price reaches a given threshold.
   - A __stop-limit order__ is a stop order that becomes a limit order when the stated price (known as the stop price) is reached. 
 *(ref: __[the freedictionary.com](http://financial-dictionary.thefreedictionary.com/Order)__)*
  - ...
