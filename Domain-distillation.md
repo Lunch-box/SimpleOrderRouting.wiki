@@ -1,6 +1,8 @@
 The perfect place to keep an eye on what we learned during our SOR journey.
 - - -
 
+Our SOR will handle Stocks.
+
 ## Types of SOR
 + We distinguish two kind of Smart Order Routing system:
  + __Legacy SOR:__ receives orders to be executed as inputs (from human Traders, Order Management Systems, Hedging Systems), and splits them into several limit orders on various execution venues to ensure their best execution (via order execution strategies)
@@ -27,8 +29,23 @@ We have
 + __Entry order__: A combination of an 'Entry' (limit) order and an OCO order. The OCO order will be executed only if the 'Entry' order is executed.
 + __Entry Loop__: An Entry Order which triggers the same Entry order when the previous has been executed
 
+### About Risk
+Important: the SOR must follow the risk related constraints chosen by the investor (that must be asked by the broker). e.g. Will you only accept full or partial execution?
+
+- - -
+
 ## On the market-side
-The SOR will mainly set __Limit Orders__ (indicating the price), with various modalities such as [Immediate Or Cancel-IOC](http://www.investopedia.com/terms/i/immediateorcancel.asp), or - [Good 'till Cancel-GTC](http://www.investopedia.com/terms/g/gtc.asp)
+The various Markets aren't identical in their service offering, APIs, ...
+For now, Markets will be limited to:
++ Various Order types
+ + __Market orders__ (Immediate Or Cancel-IOC, Fill Or Kill-FOK)
+ + __Limit Orders__ (indicating the price), with various modalities such as [Immediate Or Cancel-IOC](http://www.investopedia.com/terms/i/immediateorcancel.asp), or - [Good 'till Cancel-GTC](http://www.investopedia.com/terms/g/gtc.asp)
+
++ Variable Rounding rules for prices and quantities
+
++ Different Market opening hours
+
++ Other subtle differences in order lifecycle management (TBD)
 
 A Limit Order is usually defined by:
 + A quantity
@@ -40,12 +57,7 @@ __Important for SOR:__ the investor-side lifecycle must be different from the ma
 
 ## Orders Execution Strategies
 The simplest ones:
+
 1. __Simple Strategy:__ Targets one market only to execute related order(s)
-1. __Sweep Strategy:__ Targets multiple markets to execute related order(s) - very common on FX
 
-## About Risk
-Important: the SOR must follow the risk related constraints chosen by the investor (that must be asked by the broker). e.g. Will you only accept full or partial execution?
-
-## On FX
-There are various kind of liquity providers (cummulatives or independant) and as usual: tons of per-market specificities (e.g. Reuters only accept 1M minimum etc.)
-
+1. __Sweep Strategy:__ Targets multiple markets to execute related order(s)
