@@ -5,7 +5,7 @@ As an investor I want to be able to send an order for a quantity greater than is
 
 ### scenario 1: 
  __Given__ market A: 150 @ $100, 
-  market B: 55 @ $100 
+  market B: 55 @ $101 
  __When__ Investor wants to buy 125 stocks @ $100
  __Then__ SOR sends one order (125 @ $100) on market A
 
