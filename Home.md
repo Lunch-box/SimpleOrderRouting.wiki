@@ -1,4 +1,4 @@
-# The SOR #LunchBox project
+# The #SORLunchBox project
 
 Is a prototype of a Smart Order Routing (financial) system. The opportunity for a mob of Lunch-boxers, to explore -at noon- various technical approaches in reactive programming (__[Sequencer](https://dupdob.wordpress.com/tag/sequencer/)__ as [presented at DEVOXX](https://dupdob.wordpress.com/2014/08/19/our-devoxx-2014-talk/), __[LMAX Disruptor](http://lmax-exchange.github.io/disruptor/)__, RX, ...), but probably also Event sourcing, Hexagonal Architecture, etc.
 
