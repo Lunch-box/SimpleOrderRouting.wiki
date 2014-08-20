@@ -11,6 +11,10 @@ Note: Markets can be static.
     WHEN Investor wants to buy 125 stocks at $100
     THEN SOR executes 125 stocks at $100
 
-    
+### Hey I can edit this ! Another, more literate version (and step 1 & 2 use the same stepdef)
+    Given Market A has 150 stocks at $100
+    And Market B has 55 stocks at $101
+    When an investor wants to buy 125 stocks at $100
+    Then SOR executes 125 stocks at $100
 
 
