@@ -1,7 +1,7 @@
 # #SORLunchBoxProject Logbook
 
 ## Day1
-__Cyrille and Ozgur are joining the initiative__ and both of them have business expertise related to the SOR: __they will be our domain experts__. Like Tomasz, Ozgur is working for the FX business line (and he's working on a real SOR system). Cyrille is actually the head of the front-office technical architecture, but has lots of business expertise in that area (as in many other within the bank). 
+__Cyrille and Ozgur are joining the initiative__ and both of them have business expertise related to the SOR: __they will be our domain experts__. Like Tomasz, Ozgur is working for the FX business line (and he's working on a real SOR system). Cyrille is actually the head of the front-office technical architecture (i.e. he's Thomas' boss), but has lots of business expertise in that area (as in many other within the bank). 
 
 Thomas & Tomasz introduced the project objectives to the 2 new joiners and we all brainstorm about it. The proper time to review what Tomasz & Thomas have been working on and to present ourselves (what we did before, and how we're connected to the SOR concept). We decided to test __the [Mob programming](http://mobprogramming.org/hyper-teams/) way__.
 
