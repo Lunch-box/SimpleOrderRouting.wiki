@@ -1,6 +1,6 @@
 # #SORLunchBox Logbook
 
-We won't describe here the first 2 sessions where Tomasz and Thomas were alone to bootstrap the project (before we constituted the mob).
+This logbook will only focus on the project from the moment the mob has been constituted. In other words, we won't describe here the first 2 sessions where Tomasz and Thomas were alone to bootstrap this project.
 
 ## Day1
 __Cyrille and Ozgur have just joined the initiative__ and both of them have business expertise related to the SOR: __they will be our domain experts!__. Like Tomasz, Ozgur is working for the FX business line (and working on a real SOR system). Cyrille is actually the head of the front-office technical architecture (i.e. he's Thomas' boss), but has lots of business expertise in that area (as in many other within the bank). 
