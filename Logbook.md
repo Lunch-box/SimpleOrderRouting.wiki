@@ -7,7 +7,7 @@ Thomas & Tomasz introduced the project objectives to the 2 new joiners and we al
 
 
 ## Day2
-We meet with the mob and discuss about the responsibilities of a SOR. __The proper time to clarify some terms and to start to build our [[Ubiquitous Language]]__. We identify 2 bounded contexts: one on the investor-side, the other on the market-side. We also clarify lots of vocabulary in the context of our project: is an "order" the same concept whether we are investor/trader-side or market-side? what's a market? an investor? etc. 
+We meet with the mob and discuss about the responsibilities of a SOR. __The proper time to clarify some terms and to start to build our [[Ubiquitous Language]]__. We identify 2 different business contexts: one on the investor-side, the other on the market-side. We also clarify lots of vocabulary in the context of our project: is an "order" the same concept whether we are investor/trader-side or market-side? what's a market? an investor? etc. 
 
 We ended the session by cleaning all that have previously been done by Thomas and Tomasz and by restarting from scratch. __We started to work on our first acceptance test__ (and have a debate about it). Since one of our value is *low ceremony* (see our principles on the Home page), we decided NOT to use Specflow for that, but to implement our acceptance tests as simple xUnit ones for the moment. Our first user story and its first scenario is written our our wiki (the *gherkin* way), related test code is also written. Ding dong. End of the session.
 
