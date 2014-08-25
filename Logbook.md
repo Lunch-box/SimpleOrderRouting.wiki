@@ -34,8 +34,11 @@ Next step for the mob was to try to 'green' our very first acceptance test. Time
 While we were back on our first acceptance test that manages two Markets, __we debated about [CQS](https://gist.github.com/tjaskula/1101258816984cc64e64), [Hexagonal Architecture](http://tpierrain.blogspot.fr/2013/08/a-zoom-on-hexagonalcleanonion.html), but mostly on how to design our SOR API__:
 
 In particular, we had to share the importance of a 2-steps order routing:
-1. One step to create the identity of the *SmartOrder* & to be able to subscribe for further event notifications. 
-2. The second step to Concretely *"Route"* this *SmartOrder*
+
+1. One step to create the identity of the *SmartOrder* & to be able to subscribe for further event notifications.
+ 
+2. The second step to Concretely trigger the *SmartOrder* routing.
+
 Crucial steps to prevent us from suffering from race conditions (e.g. if the OrderExecuted event is raised before we had the chance to subscribe on it).
 
 Also, __should we raise the Executed events from the Market itself? from the corresponding Order proxies?__ 
