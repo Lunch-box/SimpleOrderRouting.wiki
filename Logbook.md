@@ -31,13 +31,13 @@ Enough said & enough sandwiches: time to code!
 
 Next step for the mob was to try to 'green' our very first acceptance test. Time for us to start digging below our acceptance test, to the unit-test level. Concretely speaking, it led us to work on our Market (mock) type. As of today, we needed this market to support 2 kind of orders for execution (i.e. market orders and limit orders). First unit tests for our Market mock/simulation, and green implementation for both of them quite easily.
 
-While we were back to our first acceptance test that manages 2 Markets, we debated about how to design our SOR API:
+While we were back to our first acceptance test that manages two Markets, __we debated about [Hexagonal Architecture](http://tpierrain.blogspot.fr/2013/08/a-zoom-on-hexagonalcleanonion.html), but mostly on how to design our SOR API__:
 
 In particular, we had to share the importance of a 2-steps order routing:
 1. One step to create the identity of the *SmartOrder* & to be able to subscribe for further event notifications. 
 2. The second step to Concretely *"Route"* this *SmartOrder*
 Crucial steps to prevent us from suffering from race conditions (e.g. if the OrderExecuted event is raised before we had the chance to subscribe on it).
 
-Also, should we raise the Executed events from the Market itself? from the corresponding Order proxies? 
+Also, __should we raise the Executed events from the Market itself? from the corresponding Order proxies?__ 
 *Ding-dong! end of our lunch session*.
 
