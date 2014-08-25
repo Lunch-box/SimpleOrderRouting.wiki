@@ -29,16 +29,15 @@ After a short debrief on what we were doing to our *guest-of-the-day*, we made s
 
 Enough said & enough sandwiches: time to code! 
 
-Next step for the mob was to try to '*green*' our very first acceptance test. Time for us to start digging around from the acceptance test level, to the unit-test one. Concretely speaking, it led us to work on our Market (mock) type. As of today, we needed this market to support 2 kind of orders for execution (i.e. market orders and limit orders). First unit tests for our Market mock/simulation, and *green* implementation for both of them quite easily.
+Next step for the mob was to try to 'green' our very first acceptance test. Time for us to start digging below our acceptance test, to the unit-test level. Concretely speaking, it led us to work on our Market (mock) type. As of today, we needed this market to support 2 kind of orders for execution (i.e. market orders and limit orders). First unit tests for our Market mock/simulation, and green implementation for both of them quite easily.
 
 While we were back to our first acceptance test that manages 2 Markets, we debated about how to design our SOR API:
 
-In particular, we had to share the importance of a 2 steps order routing:
+In particular, we had to share the importance of a 2-steps order routing:
 1. One step to create the identity of the *SmartOrder* & to be able to subscribe for further event notifications. 
 2. The second step to Concretely *"Route"* this *SmartOrder*
-Crucial steps to prevent us from suffering from race conditions (e.g. the OrderExecuted event being raised before we are able to subscribe on it).
+Crucial steps to prevent us from suffering from race conditions (e.g. if the OrderExecuted event is raised before we had the chance to subscribe on it).
 
-Also, should we raise the Executed events from the Market itself? from the corresponding Order proxies? Ding-dong! end of our lunch session.
-
-
+Also, should we raise the Executed events from the Market itself? from the corresponding Order proxies? 
+*Ding-dong! end of our lunch session*.
 
