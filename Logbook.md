@@ -7,10 +7,38 @@ __Cyrille and Ozgur have just joined the initiative__ and both of them have busi
 
 Thomas & Tomasz introduced the project objectives to the 2 new joiners and we all brainstormed about it. The proper time to review what Tomasz & Thomas have been working on and to present ourselves (what we did before, and how we're connected to the SOR concept). We decided to test __the [Mob programming](http://mobprogramming.org/hyper-teams/) way__ for the project.
 
+- - -
 
 ## Day2
 We met with the mob and discussed about the responsibilities of a SOR. __The proper time to clarify some terms and to start to build our [[Ubiquitous Language]]__. We identify 2 different business contexts: one on the investor-side, the other on the market-side. We also clarify lots of vocabulary in the context of our project: is an "order" the same concept whether we are investor/trader-side or market-side? what's a market? an investor? etc. 
 
 We ended the session by cleaning all that have previously been done by Thomas and Tomasz and by restarting from scratch. __We started to work on our first acceptance test__ (and have a debate about it). Since one of our value is *low ceremony* (__[see our principles here](https://github.com/Lunch-box/SimpleOrderRouting/wiki#our-approach)__), we decided NOT to use Specflow for that, but to implement our acceptance tests as simple xUnit ones (for the moment). Our first user story and its first scenario are written our our wiki (the *gherkin* way), related code for this test is also written. Ding dong. End of the session.
+
+- - -
+
+## Day 3 (August 25th 2014)
+
+__Without Ozgur, but with an exceptional guest this time: [@Cyriux](https://twitter.com/cyriux)__, we continued our explorations.
+
+After a short debrief on what we were doing to our *guest-of-the-day*, we made some domain distillation all together (using the *reformulation* tool). Funny to see that __[Cyriux](https://twitter.com/cyriux)__ was asking pretty much the same questions as the one we asked ourselves the day before. E.g.:
++ "*You are talking about 'Orders'. Are the investor-side orders, similar to the market-side ones?*"
+  + "No. But all the traders are using the same 'orders' terminology for both of them".
++ "*Can we talked about investor-orders and market-orders?*"
+  + "No. A Market Order is already a specific kind of order (to conduct a transaction at the current market price)."
++ etc.
+
+Enough said & enough sandwiches: time to code! 
+
+Next step for the mob was to try to '*green*' our very first acceptance test. Time for us to start digging around from the acceptance test level, to the unit-test one. Concretely speaking, it led us to work on our Market (mock) type. As of today, we needed this market to support 2 kind of orders for execution (i.e. market orders and limit orders). First unit tests for our Market mock/simulation, and *green* implementation for both of them quite easily.
+
+While we were back to our first acceptance test that manages 2 Markets, we debated about how to design our SOR API:
+
+In particular, we had to share the importance of a 2 steps order routing:
+1. One step to create the identity of the *SmartOrder* & to be able to subscribe for further event notifications. 
+2. The second step to Concretely *"Route"* this *SmartOrder*
+Crucial steps to prevent us from suffering from race conditions (e.g. the OrderExecuted event being raised before we are able to subscribe on it).
+
+Also, should we raise the Executed events from the Market itself? from the corresponding Order proxies? Ding-dong! end of our lunch session.
+
 
 
