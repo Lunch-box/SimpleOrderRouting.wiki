@@ -1,4 +1,4 @@
-# #SORLunchBoxProject Logbook
+# #SORLunchBox Logbook
 
 We won't describe here the first 2 sessions where Tomasz and Thomas were alone (before we constitute the mob).
 
