@@ -44,3 +44,14 @@ Crucial steps to prevent us from suffering from race conditions (e.g. if the Ord
 Also, __should we raise the Executed events from the Market itself? from the corresponding Order proxies?__ 
 *Ding-dong! end of our lunch session*.
 
+- - -
+
+## Day 4 (August 26th 2014)
+
+After a short clarification about the boundaries of our SOR's hexagon (for now virtual, since it's only in our heads ;-), __we continued to warm-up our mob programming efficiency__.
+
+Indeed, after 3 times 2 hours of collective work since we started, we still have to learn how to communicate / understand each others, and to share a single keyboard. __In other words, to build our common culture for the mob and the project__.
+
+Following TDD and YAGNI principle, we continued to work in order to make our first acceptance test pass. On our way, __we renamed the SmartOrder type to InvestorInstruction__. Should it be a simple value object or a state machine exposing events like (Instruction)Executed? We finally picked the second option, cause we found no relevant other place for raising such events. To make this 1st acceptance test pass, we implemented the logic that tries to execute limit orders (on the markets) within the SmartOrderRouterEngine, but this will more likely be migrated within the InvestorInstruction afterwards, or something else aggregated by the InvestorInstruction. Cause __we clearly have a *code smell* here, with the SmartOrderRouterEngine asking an InvestorInstruction to raise its Executed event__).
+
+After we *green* our 1st acceptance test and achived a tiny related refactoring, we added then our second acceptance test:  ShouldExecuteInstructionWhenThereIsEnoughLiquidityOnTheMarkets(). This test illustrates our capability to execute multiple limit orders on various markets in order to fully execute the initial InvestorInstruction. We added the AllowPartialExecution option for orders and... *Ding dong!* End of the session.
