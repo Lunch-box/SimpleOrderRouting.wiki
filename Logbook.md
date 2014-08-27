@@ -56,6 +56,6 @@ Following TDD and YAGNI principle, we continued to work in order to make our fir
 
 To make this 1st acceptance test pass, we implemented the logic that tries to execute limit orders (on the markets) within the SmartOrderRouterEngine type, but this will more likely be migrated to the InvestorInstruction afterwards (or something else more cohesive and aggregated by the InvestorInstruction). Cause __we clearly have a *code smell* here, with the SmartOrderRouterEngine explicitly raising the InvestorInstruction's Executed event__).
 
-After we *green* our 1st acceptance test and achieved a tiny related refactoring (RED, GREEN, REFACTOR), we added then our second acceptance test:  ShouldExecuteInstructionWhenThereIsEnoughLiquidityOnTheMarkets(). This test illustrates our capability to execute multiple limit orders on various markets in order to fully execute the initial InvestorInstruction. 
+After we *green* our 1st acceptance test and achieved a tiny related refactoring (RED, GREEN, REFACTOR), __we added then our second acceptance test__:  ShouldExecuteInstructionWhenThereIsEnoughLiquidityOnTheMarkets(). This test illustrates our capability to execute multiple limit orders on various markets in order to fully execute the initial InvestorInstruction. 
 
 We started by adding the AllowPartialExecution option for orders and... *Ding dong!* End of the session.
