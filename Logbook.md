@@ -48,7 +48,7 @@ Also, __should we raise the Executed events from the Market itself? from the cor
 
 ## Day 4 (August 26th 2014)
 
-After a short clarification about the boundaries of our SOR's hexagon (for now virtual, since it's only in our heads ;-), __we decided not to focus on the ports and adapters yet__ (e.g.: investor-side SOR external APIs), __but to focus on the domain code that will be hosted inside the SOR hexagon instead__. 
+After a short clarification about the boundaries of our SOR's hexagon (for now virtual, since it's only in our heads ;-), __we decided not to focus on [the ports and adapters](http://tpierrain.blogspot.fr/2013/08/a-zoom-on-hexagonalcleanonion.html) yet__ (e.g.: investor-side SOR external APIs), __but to focus on the domain code that will be hosted inside the SOR hexagon instead__. 
 
 We also __continued to warm-up our mob programming efficiency__. Indeed, after 3 times 2 hours of collective work only, we still have to learn how to communicate / understand each others, and to share a single keyboard. __In other words, to build our team culture for the mob and the project__.
 
