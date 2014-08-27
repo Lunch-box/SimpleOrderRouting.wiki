@@ -48,9 +48,9 @@ Also, __should we raise the Executed events from the Market itself? from the cor
 
 ## Day 4 (August 26th 2014)
 
-After a short clarification about the boundaries of our SOR's hexagon (for now virtual, since it's only in our heads ;-), __we continued to warm-up our mob programming efficiency__.
+After a short clarification about the boundaries of our SOR's hexagon (for now virtual, since it's only in our heads ;-), __we decided not to focus on the ports and adapters yet__ (e.g.: investor-side SOR external APIs), __but to focus on the domain code that will be hosted inside the SOR hexagon instead__. 
 
-Indeed, after 3 times 2 hours of collective work only, we still have to learn how to communicate / understand each others, and to share a single keyboard. __In other words, to build our team culture for the mob and the project__.
+We also __continued to warm-up our mob programming efficiency__. Indeed, after 3 times 2 hours of collective work only, we still have to learn how to communicate / understand each others, and to share a single keyboard. __In other words, to build our team culture for the mob and the project__.
 
 Following TDD and the YAGNI principle, we continued to work in order to make our first acceptance test pass. On our way, __we renamed the SmartOrder type to InvestorInstruction__. Should it be a simple value object or an entity object exposing events such as (Instruction)Executed? We finally picked the second option, cause we found no relevant other place for raising such events. 
 
