@@ -2,7 +2,7 @@
 
 This logbook will only focus on the project from the moment the mob has been constituted. In other words, we won't describe here the first 2 sessions where Tomasz and Thomas were alone to bootstrap this project.
 
-Also, keep in mind that __all those 'days' described are only 1:30 or 2 hours sessions of mob programming at lunch__.
+Also, keep in mind that __all those 'days' described are only 1:30 or 2 hours sessions each, of mob programming at lunch__.
 
 - - -
 
