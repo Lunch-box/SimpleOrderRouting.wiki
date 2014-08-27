@@ -52,7 +52,7 @@ After a short clarification about the boundaries of our SOR's hexagon (for now v
 
 Indeed, after 3 times 2 hours of collective work only, we still have to learn how to communicate / understand each others, and to share a single keyboard. __In other words, to build our team culture for the mob and the project__.
 
-Following TDD and YAGNI principle, we continued to work in order to make our first acceptance test pass. On our way, __we renamed the SmartOrder type to InvestorInstruction__. Should it be a simple value object or an entity object exposing events such as (Instruction)Executed? We finally picked the second option, cause we found no relevant other place for raising such events. 
+Following TDD and the YAGNI principle, we continued to work in order to make our first acceptance test pass. On our way, __we renamed the SmartOrder type to InvestorInstruction__. Should it be a simple value object or an entity object exposing events such as (Instruction)Executed? We finally picked the second option, cause we found no relevant other place for raising such events. 
 
 To make this 1st acceptance test pass, we implemented the logic that tries to execute limit orders (on the markets) within the SmartOrderRouterEngine type, but this will more likely be migrated to the InvestorInstruction afterwards (or something else more cohesive and aggregated by the InvestorInstruction). Cause __we clearly have a *code smell* here, with the SmartOrderRouterEngine explicitly raising the InvestorInstruction's Executed event__).
 
