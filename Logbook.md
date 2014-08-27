@@ -20,7 +20,7 @@ We ended the session by cleaning all that have previously been done by Thomas an
 
 __Without Ozgur, but with an exceptional guest this time: [@Cyriux](https://twitter.com/cyriux)__, we continued our explorations.
 
-After a short debrief on what we were doing to our *guest-of-the-day*, we made some domain distillation all together (using the always useful *reformulation* tool). Funny to see that __[Cyriux](https://twitter.com/cyriux)__ was asking pretty much the same questions as the one we asked ourselves the day before. E.g.:
+After a short debrief on what we were doing to our *guest-of-the-day*, __we made some domain distillation all together__ (using the always useful *reformulation* tool). Funny to see that __[Cyriux](https://twitter.com/cyriux)__ was asking pretty much the same questions as the one we asked ourselves the day before. E.g.:
 + "*You are talking about 'Orders'. Are the investor-side orders, similar to the market-side ones?*"
   + "No. But all the traders are using the same 'orders' terminology for both of them".
 + "*Can we talked about investor-orders and market-orders?*"
