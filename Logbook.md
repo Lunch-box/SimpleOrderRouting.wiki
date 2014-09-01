@@ -63,3 +63,7 @@ To make this 1st acceptance test pass, we implemented the logic that tries to ex
 After we *green* our 1st acceptance test and achieved a tiny related refactoring (RED, GREEN, REFACTOR), __we added then our second acceptance test__:  ShouldExecuteInstructionWhenThereIsEnoughLiquidityOnTheMarkets(). This test illustrates our capability to execute multiple limit orders on various markets in order to fully execute the initial InvestorInstruction. 
 
 We started by adding the AllowPartialExecution option for orders and... *Ding dong!* End of the session.
+
+## Day 5 (September 1st 2014)
+Thomas being out today, Ozgur, Tomasz and myself started by a quick retrospective of previous work in order to decide what to do next. We discussed whether unit tests were necessary for our pseudo-market class, as they were not a significant output; but they are also critical to the design of the system, and TDD is an excellent method to build an API.
+
