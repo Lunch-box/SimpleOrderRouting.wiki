@@ -64,6 +64,6 @@ After we *green* our 1st acceptance test and achieved a tiny related refactoring
 
 We started by adding the AllowPartialExecution option for orders and... *Ding dong!* End of the session.
 
-[Next days](https://github.com/Lunch-box/SimpleOrderRouting/wiki/Logbook2)
+[Next days](https://github.com/Lunch-box/SimpleOrderRouting/wiki/Logbook-2)
 
 
