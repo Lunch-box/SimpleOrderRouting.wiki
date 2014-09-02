@@ -27,10 +27,20 @@ To be continued...
 - - -
 ## Day 6 (September 2nd 2014)
 
-Today's session was without Ozgur (unfortunately tied to production troubleshooting), and started with a very short catch-up for me (Thomas) that have missed the day before. Very short indeed, thanks to the corresponding logbook entry read this morning ;-)
+Today's session was without Ozgur (unfortunately tied to production troubleshooting), and started with a very short catch-up for me since I have missed the day before. Very short indeed, thanks to the corresponding logbook entry written by Cyrille yesterday.
 
-Anyway, the mob started this session by deciding what to do as the next step. We gave us 2 options:
-1. To continue on the functional path, by adding a new feature in order to force us to introduce market data as inputs for our SOR (the ultimate missing integration point if you remember the diagram drawn at the beginning)
-1. To start building an acceptance test tool (including performance runs), that will allow us to start measuring our SOR. Ok, it doesn't do much a thing today, but the idea is to iteratively build our measurement and tests tools
+Anyway, we started this session by deciding what to do as the next step. Like *Raylan GIVENS* used to do with the bandits, we were left to ourselves 2 options:
 
-We decided to follow the functional path in order to have all integration points ready before we automate, stubs, , since it seemed to us that it was important to build our 
+1. To continue on the functional path, by adding a new feature in order to force us __to introduce Market Data as inputs for our SOR__ (the ultimate missing integration point if you remember [the diagram drawn at the beginning](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/SOR-bigPicture.jpg))
+
+1. To start building an acceptance test tool (including performance runs), that will allow us to start measuring our SOR. Ok, our SOR doesn't do much a thing today, but the idea here was to start building iteratively our measurement and tests tools
+
+After a tiny debate, __we decided to follow the functional path in order to have all integration points ready before we automate our stubs (for markets, for investors, etc)__. 
+
+We wanted to add Market Data support -sure- but we needed a real use case that *Justified* this introduction. This is where Cyrille suggested to add a test showing that the SOR is able to weight average execution on the various markets offering the expected price. Functionaly speaking, this allows the SOR to weight average the odds for execution (it won't put all its eggs on the same *market* - where we may face difficulties for execution).
+
+Ok then: __we added this 3rd acceptance test__ (RED) and updated the SOR implementation to make it GREEN. Time for the Route() method of the SOR engine to:
+1. Capture/snapshot all available quantities for the requested price (or better) across all the markets.
+1. Split the investor instruction into sub-Limit Orders created on the various markets
+1. Raise the Executed event once all sub orders are executed
+
