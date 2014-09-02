@@ -27,7 +27,7 @@ To be continued...
 - - -
 ## Day 6 (September 2nd 2014)
 
-Today's session was without Ozgur (unfortunately tied to production troubleshooting), and started with a very short catch-up for Thomas that had missed the day before. Very short indeed, thanks to the corresponding logbook entry read this morning ;-)
+Today's session was without Ozgur (unfortunately tied to production troubleshooting), and started with a very short catch-up for me (Thomas) that have missed the day before. Very short indeed, thanks to the corresponding logbook entry read this morning ;-)
 
 Anyway, the mob started this session by deciding what to do as the next step. We gave us 2 options:
 1. To continue on the functional path, by adding a new feature in order to force us to introduce market data as inputs for our SOR (the ultimate missing integration point if you remember the diagram drawn at the beginning)
