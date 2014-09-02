@@ -24,3 +24,13 @@ Once the proper quantity decrementation logic was in place, our test was finaly 
 Therefore, we are contemplating adding boilerplate code on top of that so we can have a scenario runner. This approach would allow us to describe a benchmark scenario in some file format, and have it run through the system. Tomasz rightfully pointed out this would help us **track our progress**.
 
 To be continued...
+- - -
+## Day 6 (September 2nd 2014)
+
+Today's session was without Ozgur (unfortunately tied to production troubleshooting), and started with a very short catch-up for Thomas that had missed the day before. Very short indeed, thanks to the corresponding logbook entry read this morning ;-)
+
+Anyway, the mob started this session by deciding what to do as the next step. We gave us 2 options:
+1. To continue on the functional path, by adding a new feature in order to force us to introduce market data as inputs for our SOR (the ultimate missing integration point if you remember the diagram drawn at the beginning)
+1. To start building an acceptance test tool (including performance runs), that will allow us to start measuring our SOR. Ok, it doesn't do much a thing today, but the idea is to iteratively build our measurement and tests tools
+
+We decided to follow the functional path in order to have all integration points ready before we automate, stubs, , since it seemed to us that it was important to build our 
