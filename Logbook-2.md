@@ -65,11 +65,10 @@ Just enough time to fix all our acceptance tests in one move, and *Ding Dong!*. 
 
 We __RED__ -ed, we __GREEN__ -ed, next session will probably start with the __REFACTOR__ -ing of our SOR.Route() method (with lots of *code smells* inside).
 
-And after that, we will be ready to build our (performance) acceptance test harness and to start digging an asynchronous implementation, and various technical strategies. But that will be for other sessions.
+After that, we will be ready to initiate our (performance) acceptance test harness, and to start digging asynchronous implementation & various technical strategies. 
 
-TBC...
+But let's discover what the future holds for us in other sessions.
 
 - - - 
-
 
 
