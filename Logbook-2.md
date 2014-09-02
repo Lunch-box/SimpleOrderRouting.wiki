@@ -27,20 +27,49 @@ To be continued...
 - - -
 ## Day 6 (September 2nd 2014)
 
-Today's session was without Ozgur (unfortunately tied to production troubleshooting), and started with a very short catch-up for me since I have missed the day before. Very short indeed, thanks to the corresponding logbook entry written by Cyrille yesterday.
+Today's session was without Ozgur (unfortunately tied to production troubleshooting), and started with a very short catch-up for me since I have missed the session of the day before. Very short indeed, thanks to the corresponding logbook entry written by Cyrille yesterday.
 
 Anyway, we started this session by deciding what to do as the next step. Like *Raylan GIVENS* used to do with the bandits, we were left to ourselves 2 options:
 
-1. To continue on the functional path, by adding a new feature in order to force us __to introduce Market Data as inputs for our SOR__ (the ultimate missing integration point if you remember [the diagram drawn at the beginning](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/SOR-bigPicture.jpg))
+1. To continue on the functional path, by adding a new feature to force us __to introduce Market Data as inputs for our SOR__ (the ultimate missing *integration point* if you remember [the diagram drawn at the beginning](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/SOR-bigPicture.jpg))
 
-1. To start building an acceptance test tool (including performance runs), that will allow us to start measuring our SOR. Ok, our SOR doesn't do much a thing today, but the idea here was to start building iteratively our measurement and tests tools
+1. To start building an acceptance test tool (including performance runs), that will allow us to start measuring our SOR, and to run the same way whatever the technical implementation we will compare for the "inside" (e.g.: F#, C# the LMAX way, C# [the Michonne way](https://github.com/tpierrain/Michonne), etc.). Ok, our SOR doesn't do much a thing today, but the idea here is to start building iteratively our measurement and tests tools
 
-After a tiny debate, __we decided to follow the functional path in order to have all integration points ready before we automate our stubs (for markets, for investors, etc)__. 
+After a short discussion, __we decided to follow the functional path in order to have all integration points ready before we automate our stubs (for markets, for investors, etc)__ and start to implement various technical strategies. 
 
-We wanted to add Market Data support -sure- but we needed a real use case that *Justified* this introduction. This is where Cyrille suggested to add a test showing that the SOR is able to weight average execution on the various markets offering the expected price. Functionaly speaking, this allows the SOR to weight average the odds for execution (it won't put all its eggs on the same *market* - where we may face difficulties for execution).
+We wanted to add Market Data support -sure- but we needed a real use case that *Justified* this introduction. This is where Cyrille suggested to add a test showing that the SOR is able to weight average execution on the various markets offering the expected price. Functionally speaking, this allows the SOR to weight average the odds for execution and thus, not putting all its execution eggs on the same *market* (interesting if we face difficulties to execute on it).
 
-Ok then: __we added this 3rd acceptance test__ (RED) and updated the SOR implementation to make it GREEN. Time for the Route() method of the SOR engine to:
-1. Capture/snapshot all available quantities for the requested price (or better) across all the markets.
-1. Split the investor instruction into sub-Limit Orders created on the various markets
-1. Raise the Executed event once all sub orders are executed
+Ok then: __we added this 3rd acceptance test__ (RED as expected) and updated the SOR implementation to make it GREEN. Our SOR.Route() method was now:
+
+1. Capturing/snapshoting all available quantities for the requested price (or better) across all the markets.
+
+1. Splitting the investor instruction into sub-Limit Orders created on the various markets (using a computed ratio)
+
+1. Raising the *Executed* event once all sub Limit Orders are executed
+
+We implemented that 3-steps strategy within the Route() method, but our test was still RED (all our tests in fact). We tried to figure the reasons why. We all felt that it was a rounding or casting issue, but it was very difficult for us to confirm those intuitions. And none of our changes within the code lead the tests to GREEN...
+
+Exasperated, Cyrille left the room ... (just kidding, he had another meeting to attend ;-)
+
+Which let Tomasz and I with 3 options: 
+
+1. To debug one of our acceptance test
+
+1. To extract our routing strategy and to unit test it separately
+
+1. To read the code and to find why (i.e. to debug in our heads)
+
+Since we only had 10 minutes left, we finally decided to debug and found the explanation of our problem very shortly: our ratio to determine which quantity for Limit Orders on each markets was computed *the rookie way*: ok we had declared a decimal ratio, but by we simply divided 2 integers to compute it. Sad Panda...
+
+Just enough time to fix all our acceptance tests in one move, and *Ding Dong!*. End of the session.
+
+We REDed, we GREENed, next session will probably start with the REFACTORing of our SOR.Route() method (with lots of *code smells* inside).
+
+And after that, we will be ready to build our (performance) acceptance test harness and to start digging an asynchronous implementation, and various technical strategies. But that will be for other sessions.
+
+TBC...
+
+- - - 
+
+
 
