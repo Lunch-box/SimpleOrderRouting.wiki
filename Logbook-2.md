@@ -59,13 +59,13 @@ Which let Tomasz and I with 3 options:
 
 1. To read the code and to find why (i.e. to debug in our heads)
 
-Since we only had 10 minutes left, we finally decided to debug and found the explanation of our problem very shortly: the ratio we computed to determine which quantity per market for Limit Orders creation was computed *the rookie way*: ok we had declared a decimal ratio, but by we simply divided 2 integers to compute it. Sad Panda...
+__Since we only had 10 minutes left, we finally decided to debug__ and find the explanation of our problem very shortly: the ratio we computed to determine which quantity per market for Limit Orders creation was computed *the rookie way*: ok we had declared a decimal ratio, but by we simply divided 2 integers to compute it. Sad Panda...
 
 Just enough time to fix all our acceptance tests in one move, and *Ding Dong!*. End of the session.
 
 We __RED__ -ed, we __GREEN__ -ed, next session will probably start with the __REFACTOR__ -ing of our SOR.Route() method (with lots of *code smells* inside).
 
-After that, we will be ready to initiate our (performance) acceptance test harness, and to start digging asynchronous implementation & various technical strategies. 
+After that refactoring, we will be ready to initiate our (performance) acceptance test harness, and to start digging asynchronous implementation & various technical strategies. 
 
 But let's discover what the future holds for us in other sessions.
 
