@@ -51,6 +51,12 @@ Sor far, the mob programmers are (in alphabetical order):
  + __Tomasz JASKULA ([@tjaskula](https://twitter.com/tjaskula))__: developer and F# tweaker
  + __Thomas PIERRAIN ([@tpierrain](https://twitter.com/tpierrain))__: developer
 
+## Wanna follow us?
+You can do it through or logbook entries:
+ + __[LogBook](Logbook)__
+
+ + __[LogBook2](LogBook-2)__
+
 Disclaimer
 ----------
 Since we are doing mob programming, the identity of the commiter is not relevant (XP code collective ownership).
