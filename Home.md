@@ -53,9 +53,9 @@ Sor far, the mob programmers are (in alphabetical order):
 
 ## Wanna follow us?
 You can do it through or logbook entries:
- + __[LogBook](Logbook)__
+ + __[LogBook](Logbook)__ (day 1 => day 4)
 
- + __[LogBook2](LogBook-2)__
+ + __[LogBook2](LogBook-2)__ (day 5 => day 7)
 
 Disclaimer
 ----------
