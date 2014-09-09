@@ -74,14 +74,19 @@ But let's discover what the future holds for us in other sessions.
 ## Day 7 (September 8th 2014)
 
 We said it last week: this monday, we had to refactor our code. And this was the topic of our day.
-If you *remember what we did last summer* (last week in fact), the SmartRoutingEngine.Route() method was enormous, with too many responsibilities in it (like its SmartRoutingEngine type in general), and with some crappy event handler code inside.
+If you *remember what we did last summer* (last week in fact), the SmartRoutingEngine.Route() method was enormous, with too many responsibilities in it (like its SmartRoutingEngine type in general), and with some crappy event handler code inside. Enough! and time for action ;-)
 
 ### Splitting the Routing method
-Thus we decided to split the routing of an InvestorInstruction into various steps:
+We decided to start splitting the routing of an InvestorInstruction into various steps:
+
 1. Digest the Investor instruction
+
 2. Prepare a corresponding basket of orders to answer to his need (through a "solver" that is also an observer of market data)
+
 3. Send the orders and monitor them (e.g.: for execution)
+
 4. Feedback the investor
+
 
 Because the *Order Book* preparation concern and the *Order* "creation" concern were interlaced within our previous code, we had to introduce the concept of OrderInstruction for the *step 2.*; a kind of TODO to create an order afterwards (in the *step 3.*). Doing so, we added the concept of an *Order Basket*, even if it was not through a dedicated type yet, but a IEnumerable<OrderDescription> variable instead (i.e. a kind of TODO list).
 
