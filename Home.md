@@ -52,10 +52,10 @@ Sor far, the mob programmers are (in alphabetical order):
  + __Thomas PIERRAIN ([@tpierrain](https://twitter.com/tpierrain))__: developer
 
 ## Wanna follow us?
-You can do it through or logbook entries:
- + __[LogBook](Logbook)__ (day 1 => day 4)
+You can do it through the __[#SORLunchBox](https://twitter.com/hashtag/SORLunchBox?src=hash)__ hashtag on twitter, or directly via our logbook entries:
+ + __[LogBook](Logbook)__ (day 1 - day 4)
 
- + __[LogBook2](LogBook-2)__ (day 5 => day 7)
+ + __[LogBook2](LogBook-2)__ (day 5 - day 7)
 
 Disclaimer
 ----------
