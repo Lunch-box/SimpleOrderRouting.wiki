@@ -73,7 +73,7 @@ But let's discover what the future holds for us in other sessions.
 
 ## Day 7 (September 8th 2014)
 
-We said it last week: this monday, we had to refactor our code. And this was the topic of our day without Tomasz (on holidays during the upcoming weeks).
+We said it last week: this monday we had to refactor our code. And this was the topic of our day with Cyrille and Ozgur, but without Tomasz this time (on holidays during the upcoming weeks).
 
 If you *remember what we did last summer* (last week in fact), the SmartRoutingEngine.Route() method was enormous, with too many responsibilities in it (like its SmartRoutingEngine type in general), and with some crappy event handler code inside. Enough! and time for action ;-)
 
