@@ -88,7 +88,7 @@ We decided to start splitting the routing of an InvestorInstruction into various
 4. Feedback the investor
 
 
-Because the *Order Book* preparation concern and the *Order* "creation" concern were interlaced within our previous code, we had to introduce the concept of OrderInstruction for the *step 2.*; a kind of TODO to create an order afterwards (in the *step 3.*). Doing so, we added the concept of an *Order Basket*, even if it was not through a dedicated type yet, but a IEnumerable<OrderDescription> variable instead (i.e. a kind of TODO list).
+Because the *Order Book* preparation concern and the *Order* "creation" concern were interlaced within our previous code, we had to introduce the concept of OrderInstruction (for the *step 2.*), a kind of TODO to create an order afterwards (in the *step 3.*). Doing so, we added the concept of an *Order Basket*, even if it was not through a dedicated type yet, but a IEnumerable<OrderDescription> variable instead (i.e. a kind of TODO list).
 
 ### Introducing an InvestorInstructionSolver (strategy)
 Our previous execution strategy being a "MarketSweep", we introduced then the concept of an IInvestorInstructionSolver for the *step 2.* job, and a MarketSweepSolver as the first implementation (with our previous code extracted).
