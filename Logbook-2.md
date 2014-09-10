@@ -122,11 +122,11 @@ Tomasz out of the office, Ozgur busy (with a release), Cyrille preempted by his 
 
 But when Cyrille got back at his desk at 1PM, we finally decided to pair together on the SOR __-even if it was for a coding session of 45mn only__.
 
-Thus no big deal today; we continued our previous refactoring session __ with the extraction of a new OrderBasket type__ (replacing our former IEnumerable<OrderInstructions> variables).
+Thus no big deal today; we continued our previous refactoring session __with the extraction of a new OrderBasket type__ (replacing our former IEnumerable<OrderInstructions> variables).
 
 Doing so, we continued to simplify our code, and __to reduce the SmartOrderRoutingEngine__ (a.k.a. SOREngine) __responsibilities.__ 
 
-Indeed, our new (IOrder "composite") OrderBasket type once created - and returned by the solver - offers us a single point of contact to Send() all its aggregated orders, or to subscribe to all their OrderExecuted events __in one call only__.
+Indeed, our new (IOrder "composite") OrderBasket type once created - and returned by the solver - __offers us a single point of contact to Send() all its aggregated orders__, or to subscribe to all their OrderExecuted events __in one call only__.
 
 After a code review to ensure that we didn't missed any event unsubscription, we fix all the StyleCop issues we had, and __Ding-Dong! Time to get back to our respective work.__
 
