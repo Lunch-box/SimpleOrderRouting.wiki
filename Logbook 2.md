@@ -113,3 +113,21 @@ Our refactoring todo list has still pending items (e.g.: to transform the IEnume
 And maybe we will be able to start digging around the next development tasks (i.e. to add acceptance tests with market rejection for orders, to implement the asynchronous nature of the markets, and to build our global acceptance tests harness).
 
 TBC...
+
+- - -
+
+## Day 8 ((September 10th)
+
+Tomasz out of the office, Ozgur busy (with a release), Cyrille preempted by his boss for a lunch... I initially thought that I brought my laptop for nothing today...
+
+But when Cyrille got back at his desk at 1PM, we finally decided to pair together on the SOR __-even if it was for a coding session of 45mn only__.
+
+Thus no big deal today; we continued our previous refactoring session __ with the extraction of a new OrderBasket type__ (replacing our former IEnumerable<OrderInstructions> variables).
+
+Doing so, we continued to simplify our code, and __to reduce the SmartOrderRoutingEngine__ (a.k.a. SOREngine) __responsibilities.__ 
+
+Indeed, our new (IOrder "composite") OrderBasket type once created - and returned by the solver - offers us a single point of contact to Send() all its aggregated orders, or to subscribe to all their OrderExecuted events __in one call only__.
+
+After a code review to ensure that we didn't missed any event unsubscription, we fix all the StyleCop issues we had, and __Ding-Dong! Time to get back to our respective work.__
+
+__Short, but fun ;-) __
