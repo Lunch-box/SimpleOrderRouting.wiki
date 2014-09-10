@@ -116,7 +116,7 @@ TBC...
 
 - - -
 
-## Day 8 ((September 10th)
+## Day 8 (September 10th)
 
 Tomasz out of the office, Ozgur busy (with a release), Cyrille preempted by his boss for a lunch... I initially thought that I brought my laptop for nothing today...
 
