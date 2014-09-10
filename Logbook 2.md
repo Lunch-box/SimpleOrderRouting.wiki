@@ -130,4 +130,4 @@ Indeed, our new (IOrder "composite") OrderBasket type once created - and returne
 
 After a code review to ensure that we didn't missed any event unsubscription, we fix all the StyleCop issues we had, and __Ding-Dong! Time to get back to our respective work.__
 
-__Short, but fun ;-) __
+__Short, but fun ;-)__
