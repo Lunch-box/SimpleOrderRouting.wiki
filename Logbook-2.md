@@ -131,3 +131,19 @@ Indeed, our new (IOrder "composite") OrderBasket type once created - and returne
 After a code review to ensure that we didn't missed any event unsubscription, we fix all the StyleCop issues we had, and __Ding-Dong! Time to get back to our respective work.__
 
 __Short, but fun ;-)__
+
+## Day 9 (October 1st)
+
+Thomas is in Chicago this week, bu the rest of the team is here, and we welcome a new member: @MentelMonteiro, who did bring the laptop today.
+Having a #new member#, and coming back to the topic after #a three weeks break# mean we spent a significant part of our time discussing what have been done so far.
+
+We then started addressing our first item in the backlog, which was handling potential order rejection from the market. Indeed, we worked so far in an ideal world where our orders were always execute, which is far from being true. 
+The notification mechanism for failure was to be a C# event or a callback; there was a long discussion on how many events/callbacks was appropriate.
+We know that we will have different notifications: order execution (partial or total), order cancellation, order rejection.
+#YAGNI#
+We settle for a failure callback for the time being. Knowing we used an event for execution notification, it will be an experimentation. Of course, the idea is to choose a single notification API in the end.
+
+So we started by adjusting the existing test around order rejection (__LargeMarketOrderShouldTriggerException__), which was initialy exception based. We barely had time to make rewrite code to factor for the new *Order.Send* signature, make the test green.
+!DING! end of session. Yes, we can commit working code. But this is clearly work in progress.
+
+SEE YOU NEXT WEEK 
