@@ -134,7 +134,7 @@ __Short, but fun ;-)__
 
 ## Day 9 (October 1st)
 
-Thomas is in Chicago this week, bu the rest of the team is here, and we welcome a new member: @MentelMonteiro, who did bring the laptop today.
+Thomas is in Chicago this week, bu the rest of the team is here, and we welcome a new member: @MendelMonteiro, who did bring the laptop today.
 Having a **new member**, and coming back to the topic after **a three weeks break** mean we spent a significant part of our time discussing what have been done so far.
 
 We then started addressing our first item in the backlog, which was handling potential order rejection from the market. Indeed, we worked so far in an ideal world where our orders were always execute, which is far from being true. 
