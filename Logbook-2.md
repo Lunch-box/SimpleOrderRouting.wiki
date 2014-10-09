@@ -1,4 +1,7 @@
 ## Day 5 (September 1st 2014)
+
+*A Logbook entry written by [@Cyrdup](https://twitter.com/Cyrdup)*
+
 Thomas being out today, Ozgur, Tomasz and myself started by a quick retrospective of previous work in order to decide what to do next. We discussed whether unit tests were necessary for our pseudo-market class, as they were not a significant output; but they are also critical to the design of the system, and __TDD__ is an excellent method to build an API. Therefore we added a specific test for partial execution.
 
 We then adjusted the smart routing engine algorithm to *green* the second scenario, which bring real added value to the system by ensuring the system sends an order on each market until we reached the target quantity.
@@ -24,8 +27,12 @@ Once the proper quantity decrementation logic was in place, our test was finaly 
 Therefore, we are contemplating adding boilerplate code on top of that so we can have a scenario runner. This approach would allow us to describe a benchmark scenario in some file format, and have it run through the system. Tomasz rightfully pointed out this would help us **track our progress**.
 
 To be continued...
+
 - - -
+
 ## Day 6 (September 2nd 2014)
+
+*A Logbook entry written by [@tpierrain](https://twitter.com/tpierrain)*
 
 Today's session was without Ozgur (unfortunately tied to production troubleshooting), and started with a very short catch-up for me (since I have missed the session of the day before). Very short indeed, thanks to the previous logbook entry written by Cyrille yesterday.
 
@@ -73,6 +80,8 @@ But let's discover what the future holds for us in other sessions.
 
 ## Day 7 (September 8th 2014)
 
+*A Logbook entry written by [@tpierrain](https://twitter.com/tpierrain)*
+
 We said it last week: this monday we had to refactor our code. And this was the topic of our day with Cyrille and Ozgur, but without Tomasz this time (on holidays during the upcoming weeks).
 
 If you *remember what we did last summer* (last week in fact), the SmartRoutingEngine.Route() method was enormous, with too many responsibilities in it (like its SmartRoutingEngine type in general), and with some crappy event handler code inside. Enough! and time for action ;-)
@@ -118,6 +127,8 @@ TBC...
 
 ## Day 8 (September 10th)
 
+*A Logbook entry written by [@tpierrain](https://twitter.com/tpierrain)*
+
 Tomasz out of the office, Ozgur busy (with a release), Cyrille preempted by his boss for a lunch... I initially thought that I brought my laptop for nothing today...
 
 But when Cyrille got back at his desk at 1PM, we finally decided to pair together on the SOR __-even if it was for a coding session of 45mn only__.
@@ -133,6 +144,8 @@ After a code review to ensure that we didn't missed any event unsubscription, we
 __Short, but fun ;-)__
 
 ## Day 9 (October 1st)
+
+*A Logbook entry written by [@Cyrdup](https://twitter.com/Cyrdup)*
 
 Thomas is in Chicago this week, bu the rest of the team is here, and we welcome a new member: @MendelMonteiro, who did bring the laptop today.
 Having a **new member**, and coming back to the topic after **a three weeks break** mean we spent a significant part of our time discussing what have been done so far.
