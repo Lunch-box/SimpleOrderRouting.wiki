@@ -7,6 +7,9 @@ Also, keep in mind that __all those 'days' described are only 1:30 or 2 hours se
 - - -
 
 ## Day1
+
+*A Logbook entry written by [@tpierrain](https://twitter.com/tpierrain)*
+
 __Cyrille and Ozgur have just joined the initiative__ and both of them have business expertise related to the SOR: __they will be our domain experts!__. Like Tomasz, Ozgur is working for the FX business line (and working on a real SOR system). Cyrille is actually the head of the front-office technical architecture (i.e. he's Thomas' boss), but has lots of business expertise in that area (as in many other within the bank). 
 
 Thomas & Tomasz introduced the project objectives to the 2 new joiners and we all brainstormed about it. The proper time to review what Tomasz & Thomas have been working on and to present ourselves (what we did before, and how we're connected to the SOR concept). __We decided to experience the [Mob programming](http://mobprogramming.org/hyper-teams/) way__ for the project.
@@ -14,6 +17,9 @@ Thomas & Tomasz introduced the project objectives to the 2 new joiners and we al
 - - -
 
 ## Day2
+
+*A Logbook entry written by [@tpierrain](https://twitter.com/tpierrain)*
+
 We met with the mob and discussed about the responsibilities of a SOR. __The proper time to clarify some terms and to start to build our [[Ubiquitous Language]]__. We identify 2 different business contexts: one on the investor-side, the other on the market-side. We also clarify lots of vocabulary in the context of our project: is an "order" the same concept whether we are investor/trader-side or market-side? what's a market? an investor? etc. 
 
 We ended the session by cleaning all that have previously been done by Thomas and Tomasz and by restarting from scratch. __We started to work on our first acceptance test__ (and have a debate about it). Since one of our value is *low ceremony* (__[see our principles here](https://github.com/Lunch-box/SimpleOrderRouting/wiki#our-approach)__), we decided NOT to use Specflow for that, but to implement our acceptance tests as simple xUnit ones (for the moment). Our first user story and its first scenario are written our our wiki (the *gherkin* way), related code for this test is also written. Ding dong. End of the session.
@@ -21,6 +27,8 @@ We ended the session by cleaning all that have previously been done by Thomas an
 - - -
 
 ## Day 3 (August 25th 2014)
+
+*A Logbook entry written by [@tpierrain](https://twitter.com/tpierrain)*
 
 __Without Ozgur, but with an exceptional guest this time: [@Cyriux](https://twitter.com/cyriux)__, we continued our explorations.
 
@@ -52,6 +60,8 @@ Also, __should we raise the Executed events from the Market itself? from the cor
 
 ## Day 4 (August 26th 2014)
 
+*A Logbook entry written by [@tpierrain](https://twitter.com/tpierrain)*
+
 After a short clarification about the boundaries of our SOR's hexagon (for now virtual, since it's only in our heads ;-), __we decided not to focus on [the ports and adapters](http://tpierrain.blogspot.fr/2013/08/a-zoom-on-hexagonalcleanonion.html) yet__ (e.g.: investor-side SOR external APIs), __but to focus on the domain code that will be hosted inside the SOR hexagon instead__. 
 
 We also __continued to warm-up our mob programming efficiency__. Indeed, after 3 times 2 hours of collective work only, we still have to learn how to communicate / understand each others, and to share a single keyboard. __In other words, to build our team culture for the mob and the project__.
@@ -65,5 +75,4 @@ After we *green* our 1st acceptance test and achieved a tiny related refactoring
 We started by adding the AllowPartialExecution option for orders and... *Ding dong!* End of the session.
 
 [Next days](https://github.com/Lunch-box/SimpleOrderRouting/wiki/Logbook-2)
-
 
