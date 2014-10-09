@@ -5,11 +5,11 @@
 The mob got back to work today (but without Ozgur this time).
 
 ### Events or callbacks?
-As I was out of the office the week before for a business trip (and still a little bit jet-lagged I guess ;-) I tried to resynch myself with the ongoing work. After this brief catch up for me, Mendel took the keyboard and we continued a previous refactoring initiated to make our code more coherent (by replacing every .NET events by callbacks). Indeed, part of the code was raising .NET events, other part was expecting callbacks. After few refactoring steps, __we realized that we were not all completely enthusiastic with this decision to replace .NET events with callbacks__ (the ones given to the IOrder.Route() method for instance).
+As I was out of the office the week before for a business trip (and still a little bit jet-lagged I guess ;-) I tried to resynch myself with the ongoing work. After this brief catch up for me, Mendel took the keyboard and we continued a previous refactoring initiated to make our code more coherent (by replacing every .NET events by callbacks transmitted as argument to methods). Indeed, part of the code was raising .NET events, other part was expecting callbacks. After few refactoring steps, __we realized that we were not all completely enthusiastic with this decision to replace .NET events with callbacks__ (the ones given to the IOrder.Route() method for instance).
 
 Since we didn't have enough pros/cons arguments on that topic, __we then decided to postpone this design decision until we have enough information to take it__. We also started to instruct this design debate with pros/cons:
 
-    # Events vs. callbacks
+    # Events vs. callbacks transmitted to methods
 
     ## .NET Events pros
     + More visible / prominent part of the domain
@@ -21,6 +21,7 @@ Since we didn't have enough pros/cons arguments on that topic, __we then decided
 
     TBC...
 
+One of the pro-callback argument was also to be more aligned with the possible F# implementation of the SOR. But we finally agreed that __we rather go full F# or full C#__ (i.e. leveraging on C# concepts such as events) __rather than having a kind of lowest common denominator implementation for the SOR__.
 
 As a consequence, we frozen our refactoring efforts, and __we temporary stick to the ol' .NET event option by exposing a new Failed event on the InvestorInstruction type__.
 
