@@ -1,6 +1,6 @@
 ## Day 10 (October 8th 2014)
 
-*A Logbook entry written by Thomas P*
+*A Logbook entry written by [@tpierrain](https://twitter.com/tpierrain)*
 
 The mob got back to work today (but without Ozgur this time).
 
