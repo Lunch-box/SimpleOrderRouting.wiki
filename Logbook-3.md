@@ -1,4 +1,4 @@
-# Day 10 (October 8th 2014)
+## Day 10 (October 8th 2014)
 
 *A Logbook entry written by Thomas P*
 
