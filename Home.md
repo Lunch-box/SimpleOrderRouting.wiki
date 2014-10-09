@@ -57,6 +57,8 @@ You can do it through the __[#SORLunchBox](https://twitter.com/hashtag/SORLunchB
 
  + __[LogBook2](LogBook-2)__ (day 5 - day 9)
 
+ + __[LogBook3](LogBook-3)__ (day 10 - ...)
+
 Disclaimer
 ----------
 Since we are doing mob programming, the identity of the commiter is not relevant (XP code collective ownership).
