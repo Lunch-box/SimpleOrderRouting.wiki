@@ -16,7 +16,7 @@ Our SOR will handle Stocks.
 1. Order Execution modalities (e.g. Immediate or Cancel-IOC, Fill or Kill-FOK)
 1. Orders triggering conditions
 1. Execution strategy algorithms. E.g. 
- + WAP: Waited Average Price
+ + WAP: Weighted Average Price
  + T-WAP: execute one million every 5 minutes (cuz I want to execute 1M during the next 2 hours)
  + V-WAP: volume waited
 
