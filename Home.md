@@ -49,6 +49,7 @@ Sor far, the mob programmers are (in alphabetical order):
  + __Ozgur DEVELIOGLU ([@Zgurrr](https://twitter.com/Zgurrr))__: developer, but also domain expert
  + __Cyrille DUPUYDAUBY ([@Cyrdup](https://twitter.com/Cyrdup))__: developer, but also domain expert
  + __Tomasz JASKULA ([@tjaskula](https://twitter.com/tjaskula))__: developer and F# tweaker
+ + __Mendel MONTEIRO-BECKERMAN ([@MendelMonteiro](https://twitter.com/MendelMonteiro))__: developer
  + __Thomas PIERRAIN ([@tpierrain](https://twitter.com/tpierrain))__: developer
 
 ## Wanna follow us?
