@@ -32,7 +32,7 @@ Because __we also chat a while about the semantic of the InvestorInstruction__. 
 Concretely speaking, __that means that our *Investor Instruction* is still a valuable name__ (e.g. as an investor, I intent to cut my position on ...), __but that we'll also have to add an execution strategy type as part of the Investor Instruction arguments__.
 
 
-### Today we chat a lot... and code a little ;-)
+### Today we've chat a lot... and coded a few ;-)
 Fortunately for us Mendel had the keyboard (cause he's blazzing fast with it ;-). Unfortunately for him, my default Resharper settings was set to Visual Studio scheme (not the Resharper 2.x/IntelliJ he was used to). I said unfortunately, because even when he changed the keyboard scheme for the session, it seemed that some of the short-cuts were still disabled (probably due to some collision with VS.NET existing short-cuts). Sad Panda...
 
 #### ... another occasion for Tomasz to rant about Resharper ;-)
