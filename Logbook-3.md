@@ -54,7 +54,7 @@ From a personal point of view, I hope that I'll be more active/efficient next ti
 
 Today's session was mainly between Mendel and I. Cyrille was among us at the beginning, but he quickly left the room to attend another meeting after having contributed to our topic-of-the-day-debate (i.e. what's the next step for us).
 
-And the winner is... __to make the SOR able to success -when requested liquidity is available across the markets- despite the fact that one or more limit orders are rejected by a market__
+And the winner was... __to make the SOR able to success -when requested liquidity is available across the markets- despite the fact that one or more limit orders are rejected by a market__
 (remember? we previously implemented a weight average execution strategy - what we called *Market sweep*).
 
 ### Say "Hi!", to the *ExecutionState* (of the investor instruction)
