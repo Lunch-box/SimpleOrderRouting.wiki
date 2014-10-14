@@ -55,7 +55,7 @@ From a personal point of view, I hope that I'll be more active/efficient next ti
 Today's session was mainly between Mendel and I. Cyrille was among us at the beginning, but he quickly left the room to attend another meeting after having contributed to our topic-of-the-day-debate (i.e. what's the next step for us).
 
 And the winner was... __to make the SOR able to success -when requested liquidity is available across the markets- despite the fact that one or more limit orders are rejected by a market__
-(remember? we previously implemented a weight average execution strategy - what we called *Market sweep*).
+(remember? we previously implemented a *Market sweep* strategy. i.e.: a weight average execution on the markets).
 
 #### Please, say "Hi!" to our newjoiner: the *ExecutionState* (of the investor instruction)
 Mendel and I started then to introduce __the concept of *ExecutionState*. A kind of "*fil-rouge*" for the state of the *InvestorInstruction* during its complete life-cycle__.
@@ -71,4 +71,3 @@ To prevent from facing infinite loops on limit orders retry (due to rounding iss
 In fact, the bell rang while we were trying to *green* a test demonstrating the second mechanism (i.e.: *ShouldStopSendingOrdersToAMarketAfter3Rejects()* acceptance test). But Mendel and I have seen few things that we may improve on our code design once we'll make our test green.
 
 TBC...
-
