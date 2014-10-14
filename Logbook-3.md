@@ -45,3 +45,30 @@ I still don't know whether he's really serious or not with those statements... b
 We finished this short session by allowing partial executions to be specified at the investor level so that our *ShouldFaileWhenOrderExceedsAllMarketCapacityAndPartialExecutionNotAllowed* acceptance test finally passes, using this brand new Failed event.
 
 From a personal point of view, I hope that I'll be more active/efficient next time. That's all folks!
+
+- - -
+
+## Day 11 (October 13th 2014)
+
+*A Logbook entry written by Thomas P*
+
+Today's session was mainly between Mendel and I. Cyrille was among us at the beginning, but he quickly left the room to attend another meeting after having contributed to our topic-of-the-day-debate (i.e. what's the next step for us).
+
+And the winner is... __to make the SOR able to success -when requested liquidity is available across the markets- despite the fact that one or more limit orders are rejected by a market__
+(remember? we previously implemented a weight average execution strategy - what we called *Market sweep*).
+
+### Say "Hi!", to the *ExecutionState* (of the investor instruction)
+Mendel and I started then to introduce __the concept of *ExecutionState*. A kind of "*fil-rouge*" for the state of the *InvestorInstruction* during its complete life-cycle__.
+After few extract methods and refactoring steps, we were able to keep the execution history of any investor instruction in its corresponding *ExecutionState* (transmitted to the Solver for instance).
+
+In that new design, __the retry attempts are initiated directly from the *SmartOrderRoutingEngine* registered callback__ (for the *OrderFailed* event of the *OrderBasket*).
+__Now, we ask the Solver for another round to complete total execution if needed__.
+
+To prevent from facing infinite loops on limit orders retry (due to rounding issues with the markets weight average strategy, or if it's really impossible to execute all the *InvestorInstruction* for instance), we introduced 2 things:
+- __A *goodTill* option__ (nullable DateTime) on the investor instruction.
+- __A mechanism to prevent the SOR from sending limit orders to a Market after it send us 3 order rejections__.
+
+In fact, the bell rang while we were trying to green a test demonstrating the second mechanism (i.e.: *ShouldStopSendingOrdersToAMarketAfter3Rejects()* acceptance test).
+
+TBC...
+
