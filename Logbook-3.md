@@ -62,7 +62,7 @@ Mendel and I started then to introduce __the concept of *ExecutionState*. A kind
 After few extract methods and refactoring steps, we were able to keep the execution history of any investor instruction in its corresponding *ExecutionState* (transmitted to the Solver for instance).
 
 In that new design, __the retry attempts are initiated directly from the *SmartOrderRoutingEngine* registered callback__ (for the *OrderFailed* event of the *OrderBasket*).
-__Now, we ask the Solver for another round to complete total execution if needed__.
+__Now, the SOR engine asks the Solver for another round to complete total execution if needed__.
 
 To prevent from facing infinite loops on limit orders retry (due to rounding issues with the markets weight average strategy, or if it's really impossible to execute all the *InvestorInstruction* for instance), we introduced 2 things:
 - __A *goodTill* option__ (nullable DateTime) on the investor instruction.
