@@ -50,7 +50,7 @@ From a personal point of view, I hope that I'll be more active/efficient next ti
 
 ## Day 11 (October 13th 2014)
 
-*A Logbook entry written by Thomas P*
+*A Logbook entry written by [@tpierrain](https://twitter.com/tpierrain)*
 
 Today's session was mainly between Mendel and I. Cyrille was among us at the beginning, but he quickly left the room to attend another meeting after having contributed to our topic-of-the-day-debate (i.e. what's the next step for us).
 
@@ -71,3 +71,58 @@ To prevent from facing infinite loops on limit orders retry (due to rounding iss
 In fact, the bell rang while we were trying to *green* a test demonstrating the second mechanism (i.e.: *ShouldStopSendingOrdersToAMarketAfter3Rejects()* acceptance test). But Mendel and I have seen few things that we may improve on our code design once we'll make our test green.
 
 TBC...
+
+- - -
+
+## Day 12 (October 16th 2014)
+
+*A Logbook entry written by [@tpierrain](https://twitter.com/tpierrain)*
+
+Cyrille and Ozgur having good excuses to cut school ;-) we were 3 developers todays! Tomasz, Mendel and I.
+
+### You hear it? No?!? Listen carefully: F# port is coming...
+Before our session, Tomasz teased us with a code-review he sent us by mail. It was about what we produced during our previous session (the one he couldn't attend). Not very surprisingly, it was very much inspired by FP concepts. Mendel and I were ok with most of Tomasz proposal, but before refactoring anything, we needed to stick to our TDD hygiene: *Red, __Green__, Refactor*
+
+### Fixing the last test...
+Yes. Time to *Green* the test we've just added few days before (remember: we are only mob-ing at lunch, in 1 or 2 hours long sessions. In that condition, hard to always finish our tasks right in time).
+
+This test was checking the SOR ability to disqualify a given market after 3 missing attempts to execute Limit-Orders on it (a kind of naive implementation to avoid infinite loop for our investor instructions).
+
+We fixed it (by introducing a GetValidMarkets(price) method to the *MarketSweepSolver*). We also fixed the other test demonstrating the SOR
+ability to execute an investor instructions even when one market was
+disqualified (the 3 failures rule I was just talking about).
+
+All right sir: all green!
+
+### ... then we could start our refactoring session
+
+"Why don't we use the *Null Object* pattern here and there?", "Are we properly implementing CQS within our code?", "Why wouldn't we return some kind of monadic constructions?", ... were some of the questions we talked about (inspired by Tomasz code review).
+
+Ok, but first things first: __we wanted to make our *InvestorInstruction* class
+immutable__. To be completely honest, we were very close to start this refactoring while we were fixing the test at the beginning of the session.
+
+#### But in a mob -like when we pair- there is always someone that is enforcing our discipline: "baby steps guys! baby steps!"
+
+Our *InvestorInstruction* was pretty much immutable already, excepting  its *ExecutedQuantity* property that was updated every time a *LimitOrder* was executed (notification being made through the corresponding *ExecutionState*).
+
+#### *ExecutionState*? wouldn't it be better to name it *InstructionExecutionContext* instead?
+Yes. And that's what we led into after discussions, and few intermediate renamings (e.g. *ExecutionContext*). In fact, this recently introduced concept was involved in almost all refactoring today. But I'll let you check the code if you are interested in.
+
+### Another occasion to grasp that the "what are the next steps" topic is still very popular within our mob ;-)
+
+It took us at least 10-15 minutes to discuss it at the end of the session. With questions such as:
+
+
++ Question: Should we introduce our first performance tests before we turn our market connectivity API asynchronous in order to compare those 2 approaches?
+ + Answer: No. We are still on our __[Journey 1](https://github.com/Lunch-box/SimpleOrderRouting/wiki#our-journeys)__. Also, the market connectivity API will be asynchronous because it is the way they are in the real world. I.e.: it's a constraint, not a particular choice.
+
+
++ Q: Should we extract our (hexagonal) ports and adapters first, and then transforming our simple *Market* proxy into real APIs? (one API for feed reception, the other for order routing)
+ + A: Probably yes.
+
+
++ Q: Should we merge those two steps into one?
+ + A: Probably not. Baby steps again, to avoid a tunnel effect
+
+
+Ding-dong! Time to get back to (real) work.
