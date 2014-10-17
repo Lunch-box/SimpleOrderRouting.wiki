@@ -78,12 +78,12 @@ TBC...
 
 *A Logbook entry written by [@tpierrain](https://twitter.com/tpierrain)*
 
-Cyrille and Ozgur having good excuses to cut school ;-) we were 3 developers todays! Tomasz, Mendel and I.
+Cyrille and Ozgur having good excuses to cut school today ;-) we were 3 developers: Tomasz, Mendel and I.
 
-### You hear it? No?!? Listen carefully: F# port is coming...
+### You hear it? No?!? You hear it now? ... F# port is coming... ;-)
 Before our session, Tomasz teased us with a code-review he sent us by mail. It was about what we produced during our previous session (the one he couldn't attend). Not very surprisingly, it was very much inspired by FP concepts. Mendel and I were ok with most of Tomasz proposal, but before refactoring anything, we needed to stick to our TDD hygiene: *Red, __Green__, Refactor*
 
-### Fixing the last test...
+### Fixing the last test first...
 Yes. Time to *Green* the test we've just added few days before (remember: we are only mob-ing at lunch, in 1 or 2 hours long sessions. In that condition, hard to always finish our tasks right in time).
 
 This test was checking the SOR ability to disqualify a given market after 3 missing attempts to execute Limit-Orders on it (a kind of naive implementation to avoid infinite loop for our investor instructions).
@@ -96,21 +96,19 @@ All right sir: all green!
 
 ### ... then we could start our refactoring session
 
-"Why don't we use the *Null Object* pattern here and there?", "Are we properly implementing CQS within our code?", "Why wouldn't we return some kind of monadic constructions?", ... were some of the questions we talked about (inspired by Tomasz code review).
+"Why don't we use the *Null Object* pattern here and there?", "Are we properly implementing CQS within our code?", "Why wouldn't we return some kind of monadic constructions?", ... were some of the questions we talked about (strongly inspired by Tomasz code review).
 
 Ok, but first things first: __we wanted to make our *InvestorInstruction* class
-immutable__. To be completely honest, we were very close to start this refactoring while we were fixing the test at the beginning of the session.
+immutable__. To be completely honest, we were very close to start this refactoring while we were fixing the test at the beginning of the session. __But in a mob -like when we pair- there is always someone that is enforcing our discipline__. Here: "baby steps guys! baby steps!"
 
-#### But in a mob -like when we pair- there is always someone that is enforcing our discipline: "baby steps guys! baby steps!"
-
-Our *InvestorInstruction* was pretty much immutable already, excepting  its *ExecutedQuantity* property that was updated every time a *LimitOrder* was executed (notification being made through the corresponding *ExecutionState*).
+Our *InvestorInstruction* was pretty much immutable already, excepting  its *ExecutedQuantity* property that was updated every time a *LimitOrder* was executed (notification being made through the corresponding *ExecutionState*). Time for us to reassign the responsibility to follow what has been executed to the *ExecutionState* instead of our now immutable *InvestorInstruction*.
 
 #### *ExecutionState*? wouldn't it be better to name it *InstructionExecutionContext* instead?
 Yes. And that's what we led into after discussions, and few intermediate renamings (e.g. *ExecutionContext*). In fact, this recently introduced concept was involved in almost all refactoring today. But I'll let you check the code if you are interested in.
 
-### Another occasion to grasp that the "what are the next steps" topic is still very popular within our mob ;-)
+### The "next steps" discussion is still one of the mob's favorite ones ;-)
 
-It took us at least 10-15 minutes to discuss it at the end of the session. With questions such as:
+Indeed. It took us at least 10-15 minutes to talk about that at the end of the session. With questions such as:
 
 
 + Question: Should we introduce our first performance tests before we turn our market connectivity API asynchronous in order to compare those 2 approaches?
