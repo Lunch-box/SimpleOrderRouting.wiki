@@ -106,7 +106,7 @@ Our *InvestorInstruction* was pretty much immutable already, excepting  its *Exe
 #### *ExecutionState*? wouldn't it be better to name it *InstructionExecutionContext* instead?
 Yes. And that's what we led into after discussions, and few intermediate renamings (e.g. *ExecutionContext*). In fact, this recent concept was involved in almost all refactorings today. But I'll let you check the code if you are interested in.
 
-### Not surprisingly, the "next steps" discussion is still one of the mob's favorite ones ;-)
+### Not surprisingly, the "next steps" discussion is still one of the mob's favorite ;-)
 
 Indeed. It took us at least 10-15 minutes to talk about that at the end of the session. With questions such as:
 
