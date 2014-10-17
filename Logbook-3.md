@@ -111,16 +111,16 @@ Yes. And that's what we led into after discussions, and few intermediate renamin
 Indeed. It took us at least 10-15 minutes to talk about that at the end of the session. With questions such as:
 
 
-+ Question: Should we introduce our first performance tests before we turn our market connectivity API asynchronous in order to compare those 2 approaches?
- + Answer: No. We are still on our __[Journey 1](https://github.com/Lunch-box/SimpleOrderRouting/wiki#our-journeys)__. Also, the market connectivity API will be asynchronous because it is the way they are in the real world. I.e.: it's a constraint, not a particular choice.
++ __Question:__ Should we introduce our first performance tests before we turn our market connectivity API asynchronous in order to compare those 2 approaches?
+ + __Answer:__ No. We are still on our __[Journey 1](https://github.com/Lunch-box/SimpleOrderRouting/wiki#our-journeys)__. Also, the market connectivity API will be asynchronous because it is the way they are in the real world. I.e.: it's a constraint, not a particular choice.
 
 
-+ Q: Should we extract our (hexagonal) ports and adapters first, and then transforming our simple *Market* proxy into real APIs? (one API for feed reception, the other for order routing)
- + A: Probably yes.
++ __Q__: Should we extract our (hexagonal) ports and adapters first, and then transforming our simple *Market* proxy into real APIs? (one API for feed reception, the other for order routing)
+ + __A__: Probably yes.
 
 
-+ Q: Should we merge those two steps into one?
- + A: Probably not. Baby steps again, to avoid a tunnel effect
++ __Q__: Should we merge those two steps into one?
+ + __A__: Probably not. Baby steps again, to avoid a tunnel effect
 
 
 Ding-dong! Time to get back to (real) work.
