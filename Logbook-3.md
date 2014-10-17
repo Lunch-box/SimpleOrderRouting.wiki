@@ -104,9 +104,9 @@ immutable__. To be completely honest, we were very close to start this refactori
 Our *InvestorInstruction* was pretty much immutable already, excepting  its *ExecutedQuantity* property that was updated every time a *LimitOrder* was executed (notification being made through the corresponding *ExecutionState*). Time for us to reassign the responsibility to follow what has been executed to the *ExecutionState* instead of our now immutable *InvestorInstruction*.
 
 #### *ExecutionState*? wouldn't it be better to name it *InstructionExecutionContext* instead?
-Yes. And that's what we led into after discussions, and few intermediate renamings (e.g. *ExecutionContext*). In fact, this recently introduced concept was involved in almost all refactoring today. But I'll let you check the code if you are interested in.
+Yes. And that's what we led into after discussions, and few intermediate renamings (e.g. *ExecutionContext*). In fact, this recent concept was involved in almost all refactorings today. But I'll let you check the code if you are interested in.
 
-### The "next steps" discussion is still one of the mob's favorite ones ;-)
+### Not surprisingly, the "next steps" discussion is still one of the mob's favorite ones ;-)
 
 Indeed. It took us at least 10-15 minutes to talk about that at the end of the session. With questions such as:
 
