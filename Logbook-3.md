@@ -111,7 +111,7 @@ Yes. And that's what we led into after discussions, and few intermediate renamin
 Indeed. It took us at least 10-15 minutes to talk about that at the end of the session. With questions such as:
 
 
-+ __Question:__ Should we introduce our first performance tests BEFORE we change our market connectivity API into an asynchronous one in order to compare those 2 approaches?
++ __Question:__ Should we introduce our first performance tests BEFORE we change our market connectivity API into an asynchronous one (in order to compare those 2 approaches)?
  + __Answer:__ No. We are still on our __[Journey 1](https://github.com/Lunch-box/SimpleOrderRouting/wiki#our-journeys)__. Also, the market connectivity API will be asynchronous because it is the way they are in the real world. I.e.: it's a constraint, not a particular design choice on our hands.
 
 
