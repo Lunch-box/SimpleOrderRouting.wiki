@@ -32,6 +32,11 @@ Even if this is a spike, we will try to implement it following some principles:
 
 ![XP design](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/XPDesign.jpg)
 
+Our code conventions
+--------------------
++ We follow __[the 7 rules of a great git commit message](http://chris.beams.io/posts/git-commit/)__. In particular, every git commit subject line should always be able to complete the sentence: __If applied, this commit will__ {subject line here}
++ We follow the default full set of StyleCop rules (with few exception for the test projects)
+
 Our journeys
 ------------
 More than just sharing code, we will try to sum up and share our findings during our various journeys.
