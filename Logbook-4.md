@@ -8,7 +8,7 @@ Topic of the day was:
 
 ### Let's hexagonal our SOR!
 
-Hexadecimal?!? No. Hexagonal? for sure. For those that needed a recap on  __what the Hexagonal -or port and adapters- architecture is  => click [ HERE](http://tpierrain.blogspot.fr/2013/08/a-zoom-on-hexagonalcleanonion.html)__(beware: shameless bragging!!!)
+Hexadecimal?!? No. Hexagonal? for sure! For those that needed a recap on  __what the Hexagonal -or port and adapters- architecture is  => click [ HERE](http://tpierrain.blogspot.fr/2013/08/a-zoom-on-hexagonalcleanonion.html)__(beware: shameless bragging!!!)
 
 Ok then: let's get back to our mob thing:
 
@@ -45,24 +45,24 @@ Every time we are sending an *Order* to a *Market*, there are many steps involve
 Sounds logical right? But in reality
 
 #### There is no guarantee regarding the reception order of these 4 various kind of messages.
-For a given *Market* you may receive messages 1, 2, 3, 4, with another *Market* you will receive 1, 1bis, 3, 4, 2 ... etc. It is also worthnoting that __our SOR solver is mainly interested by 3 and 4__.
+For a given *Market* you may receive messages 1, 2, 3, 4, with another *Market* you will receive 1, 1bis, 3, 4, 2 ... etc. It is also worth-noting that __our SOR solver is mainly interested by 3 and 4__.
 
-Anyway. __Our SOR must somehow be able to cope with those *Market* discrependancies__. The question Cyrille, Mendel and I have been asking was:
+Anyway. __Our SOR must somehow be able to cope with those *Market* discrepancies__. The question Cyrille, Mendel and I have been asking was:
 
-+ "WHERE to handle those functional race conditions?"
++ WHERE to handle those functional race conditions?
 
 And our answer so far:
 
 + Somewhere part of our business logic, and not embedded in a kind of Market APIs wrapper.
 
-#### 'Cause we don't want a *leaky abstraction* layer hiding from us some of the good *Markets* informations and capabilities...
+#### 'Cause we don't want a *leaky abstraction* layer hiding from us some of the good *Markets* information and capabilities...
 
 Ok. Cyrille left us, and Mendel and I started to code.
 
 
 ### Building our first port and adapter (on the investor-side)
 
-We started to build a C# raw (i.e. without any middleware nor HTTP involved) port, and an adapter to translate from a __[DTO](http://en.wikipedia.org/wiki/Data_transfer_object)__ world.
+We started to build a C# raw (i.e. without any middleware nor HTTP involved) port, and an adapter to translate from a flat __[DTO](http://en.wikipedia.org/wiki/Data_transfer_object)__ world (i.e. not an OO one).
 
 We built it still in TDD mode, but we've been asking tons of questions during the process: how to expose our events in a non-OO world within this new external and public API for the SOR? How to do it without creating functional race conditions (where you post and instruction, and the corresponding answers/events are raised before you had the opportunity to subscribe to them, etc.).
 
