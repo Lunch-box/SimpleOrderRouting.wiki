@@ -20,7 +20,7 @@ After having whiteboard-ed our hexagon, we identified its 3 ports and adapters:
 
 1. *OrderRouting* API (markets-side)
 
-We were trying then to figure out the form of the third one: the *OrderRouting* port/adapter. Should it be a protocol or an OO API as we started to implement since the beginning? Should we introduce a kind of common layer upon all the various kind of markets to handle and protect from race conditions in the way we received the notifications/information? ... Wait a minute! (you may ask "why" here).
+We were trying then to figure out the form of the third one: the *OrderRouting* port/adapter. Should it be a protocol or an OO API as we started to implement since the beginning? Should we introduce a kind of common layer upon all the various kind of markets to handle and protect from race conditions in the way we received the notifications/information? ... Wait a minute! Did you just said "race condition"?!? (you may ask "why" here).
 
 Yes, you should... (in fact it will help me if you do it right now...)
 
