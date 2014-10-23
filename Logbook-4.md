@@ -31,7 +31,7 @@ What does it mean? Cyrille illustrated that to us through the whiteboard:
 
 ![MarketsRaceConditions](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/MarketsRaceConditions.jpg)
 
-Every time we are sending an *Order* to a *Market*, there are many steps involved on the Market side:
+Every time a client (like our SOR) is sending an *Order* to a *Market*, there are many steps involved on the Market side:
 
 + The *Order book* of the *Market* is updated, and that triggers a potential *Execution* via the *Market's Matching Engine*
 
