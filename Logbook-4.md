@@ -70,7 +70,7 @@ We started to build a C# raw (i.e. without any middleware nor HTTP involved) por
 We continued to build it in TDD mode, but we've been asking tons of questions during the elaboration of this new public API for the SOR: how to expose our events in a non-OO world? How to do it without creating functional race conditions (where you post an investor instruction, and the corresponding answers/events are raised before you had the opportunity to subscribe to them, etc.).
 
 As of today, you can have a look at:
-+ Our new __[service/API interface](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Interfaces/SmartOrderRouting/IInvestorService.cs)__ (BTW, we created a new project for SOR interfaces)
++ Our new __[service/API interface](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Interfaces/SmartOrderRouting/Investor/ISmartOrderRoutingService.cs)__ (BTW, we created a new project for SOR interfaces)
 
 but also to
 + __[The test that lead us to it](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Tests/SmartOrderRoutingServiceTests.cs)__.
