@@ -13,8 +13,11 @@ Hexadecimal?!? No. Hexagonal? for sure! For those that needed a recap on  __what
 Ok then: let's get back to our mob thing:
 
 After having whiteboard-ed our hexagon, we identified its 3 ports and adapters:
+
 1. *SmartOrderRouting* API (investor-side)
+
 1. *MarketDataFeed* API (markets-side)
+
 1. *OrderRouting* API (markets-side)
 
 We were trying then to figure out the form of the third one: the *OrderRouting* port/adapter. Should it be a protocol or an OO API as we started to implement since the beginning? Should we introduce a kind of common layer upon all the various kind of markets to handle and protect from race conditions in the way we received the notifications/information? ... Wait a minute! (you may ask "why" here).
