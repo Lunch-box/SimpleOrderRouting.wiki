@@ -65,7 +65,7 @@ Ok. Cyrille left us, and Mendel and I started to code.
 
 ### Building our first port and adapter (on the investor-side)
 
-We started to build a C# raw (i.e. without any middleware nor HTTP involved) port, and an adapter to translate from a flat __[DTO](http://en.wikipedia.org/wiki/Data_transfer_object)__ world (i.e. not an OO one).
+We started to build a C# raw (i.e. without any middleware nor HTTP involved) port, and an adapter to translate from a flat __[DTO](http://en.wikipedia.org/wiki/Data_transfer_object)__ world ... to our internal business logic (OO world).
 
 We built it still in TDD mode, but we've been asking tons of questions during the process: how to expose our events in a non-OO world within this new external and public API for the SOR? How to do it without creating functional race conditions (where you post and instruction, and the corresponding answers/events are raised before you had the opportunity to subscribe to them, etc.).
 
