@@ -97,7 +97,7 @@ In fact, it turned into to a larger discussion. Even more: into a usefull clarif
 
 Yeah, because it was obvious: Mendel and I weren't clear enough for Tomasz and Ozgur to quickly grasp what we did last monday (and what we intended to achieve in the long run). Thus, we -as a mob- decided to take a pencil, and to go to the whiteboard for clarification.
 
-Everyone then tried to explain to the others the kind of *hexagonal architecture* he was willing to implement. As you will see below, we weren't exactly at the same page ;-)
+Everyone then tried to explain to the others the kind of *hexagonal architecture* he was willing to implement. As you will see below, we really needed some clarifications ;-)
 
 ### Tomasz first
 Drew something that I tried to reproduce here in order to better grasp what was in stakes (note: the original white board picture is also displayed at the end of this post):
