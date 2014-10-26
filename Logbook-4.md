@@ -119,7 +119,7 @@ While Tomasz was drawing his diagram (slighly different as this one, I must admi
 
 According to me, there is no need to share anything between the external public API of the SOR (on the investor-side), and what the SOR needed to play with for its external interactions with the *Markets*. I don't even want to add a coupling between those 2 different kind of port/adaper blocks (the left ones and the right ones).
 
-In fact, I didn't really understood what Tomasz was trying to explain with his diagram (but we will see it why in few lines ;-). Anyway, this was the moment where I decided to take the pencil, and to draw the *Mendel-and-I version* of the (ports and adapters) *hexagonal architecture*. At least, that's what I thought at the time... ;-)
+In fact, I didn't really understood what Tomasz was trying to explain with his diagram (but we will see why in few lines ;-). Anyway, this was the moment where I decided to take the pencil, and to draw the *Mendel-and-I version* of the (ports and adapters) *hexagonal architecture*. At least, that's what I thought at the time... ;-)
 
 Let's discover this:
 
