@@ -82,3 +82,103 @@ Note: We didn't have much time to work on it (lot's of talking before, even if i
 Well guys... I think this is enough for today's Logbook entry. Next session, with (almost) the entire crew will be much more interesting regarding this SOR *hexagonalization* topic.
 
 To be continued thus...
+
+- - -
+
+## Day 14 (October 21th 2014)
+
+*A Logbook entry written by [@tpierrain](https://twitter.com/tpierrain)*
+
+Without Cyrille, but with Ozgur and Tomasz this time, Mendel and I started to explain what we did during the previous session.
+
+In fact, it turned into to a larger discussion. Even more: into a usefull clarification of what hexagonal architecture (a.k.a. *Ports and Adaptors*) meant to every one of us.
+
+## Hexagonal architecture: are we talking about the same thing?!?  ;-)
+
+Yeah, because it was obvious: Mendel and I weren't clear enough for Tomasz and Ozgur to quickly grasp what we did last monday (and what we intended to achieve in the long run). Thus, we -as a mob- decided to take a pencil, and to go to the whiteboard for clarification.
+
+Everyone then tried to explain to the others the kind of *hexagonal architecture* he was willing to implement. As you will see below, we weren't exactly at the same page ;-)
+
+### Tomasz first
+Drew something that I tried to reproduce here in order to better grasp what was in stakes (note: the original white board picture is also displayed at the end of this post):
+
+![HexaTomasz](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/HexaTomasz.jpg)
+
+What do we have here: one *Market* on the top-right corner, one *Investor* (i.e. user of our hexagonal SOR) on the bottom-left. *Lollipop* representation for interfaces. The center of the (hexagonal) SOR for the applicative and domain code. And the weighted border of the hexagon for the infrastructure code landscape.
+
+__Every port/adapter combo being drawn as a blue-dashed rectangle, they all expose whether:__
+
++ A public interface to the external investor users (mainly __outside->inside__ interactions)
+
+or
+
++ An interface to sustain interactions with the *Markets* from the inside of the hexagon (mainly __inside->outside__ interactions).
+
+
+While Tomasz was drawing his diagram (slighly different as this one, I must admit), I was bothered by something in his model: all the ports/adapters were somehow connected to each others with lines. Like if they were consistent. As a whole.
+
+According to me, there is no need to share anything between the external public API of the SOR (on the investor-side), and what the SOR needed to play with for its external interactions with the *Markets*. I don't even want to add a coupling between those 2 different kind of port/adaper blocks (the left ones and the right ones).
+
+This is where I decided to take the pencil, and to draw the *Mendel-and-I version* of the (ports and adapters) *hexagonal architecture*. At least, that's what I thought at the time... ;-)
+
+Let's discover this:
+
+### Thomas' version
+
+Reproduced here just below, __my graphical version was trying to highlight the isolation between all those sets ot port/adapter__.
+
+Ok. All those port/adapter may share part(s) of the SOR business logic (at the center of the hexagon), but not even necessary.
+
+![HexaThomas](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/HexaThomas.jpg)
+
+But funny thing: while I was drawing & explaining what I had in mind, Mendel and I just realized that we didn't share exactly the same view of what we built together ;-P
+
+In particular regarding the __[SmartOrderRoutingService](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Journey1/SmartOrderRoutingService.cs)__ (i.e.: our first port/adapter for me; something slightly different for Mendel...) Nice transition to present:
+
+### Mendel's version
+
+Attached to the YAGNI principle, I was considering our __[SmartOrderRoutingService](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Journey1/SmartOrderRoutingService.cs)__ as the first port/adapter for our SOR (a *raw C#* port/adapter on the investor-side).
+
+__Mendel__ considered it as a kind of common layer for any port/adapter (to be added) on the investor-side.
+
+Graphically speaking, Mendel's proposal could be represented like this. With the __[SmartOrderRoutingService](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Journey1/SmartOrderRoutingService.cs)__ port/adapter represented as the blue dashed form on the left (with 2 different interfaces pluged-in):
+
+![HexaMendel](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/HexaMendel.jpg)
+
+
+After those clarifications, we continued to talk about which version of the hexagonal architecture to implement all together. In fact, we really couldn't manage to share the same vision of the technical solution to be implemented (every one of us probably still being stucked somehow in our own mental model ;-)
+
+## Not able to collectively agree on the solution? => we decided to focus -at least- on its objectives:
+
+And in fact we quickly agreed on 3 points to be implemented, whatever how we will code it:
+
+1. __Our SOR business logic must be fully encapsulated__. Why? Because we need to be able to switch from one implementation (e.g. C# LMAX-like) to another (e.g. F#) without breaking the public API (the one to be used by our common acceptance test harness).
+  + As a good side-effect, this will allow every of our SOR technical implementation to freely evolve without breaking these (a kind of anti-corruption layer effect)
+
+1. __We need to expose a public interface (understand *"contract"*) for the investors (DTO oriented, and not OO)__
+
+1. __The first user of this public interface will be our upcoming acceptance test harness__ Important to have in mind in order to continue to respect the __YAGNI principle__.
+
+
+Ok... Near 1 hour of lunch-whiteboard-discussion... and still no test/code written ;-(
+
+Mendel suggested that we got back to the code... and we all agreed on that ;-)
+
+But first things first. We all decided to update our *"next steps"* backlog file (the equivalent of Kent Beck's tiny piece of paper  while he's working). Why's that? Because we didn't have lots of remaining time to code today. Thus, it seemed important to us to secure our next session productivity (by saving us some time to re-synch on our objectives next time).
+
+## As a result, next steps for us will be...
+1. To introduce the concept of (financial) instrument (mandatory to support the concept of *Market data* feeds)
+
+1. To introduce the notion of market data and the MarketData API & Port/Adapter (starting from our acceptance tests)
+
+1. To introduce the *OrderRouting* API & corresponding port/adapter
+
+1. To create our acceptance test harness (i.e. a console application generating a report after each runs session)
+
+Once these next steps written within our backlog file, we started to code by introducing the notion of *Instrument Identifier*. But quite shortly:
+
+__Ding-dong! End of the session :-( __
+
+As previously said in this post, here is the picture of our original whiteboard (part of it being erased before we took this snapshot):
+
+![MarketsRaceConditions](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/Hegagonal-firstDraft.jpg)
