@@ -131,7 +131,11 @@ Ok. All those port/adapter may share part(s) of the SOR business logic (at the c
 
 ![HexaThomas](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/HexaThomas.jpg)
 
-But funny thing: while I was drawing & explaining what I had in mind, Mendel and I just realized that we didn't share exactly the same view of what we built together ;-P
+Drawing my version had 2 consequences:
+
+1. Tomasz realized that we didn't get what he wanted to explain with his diagram. He clarified then that the lines on his diagram were here to suggest a kind of pipeline with some port/adapters. According to him, the debate was much more related to the boundaries of our hexagon and where port/adapters instantiation & composition should be done.
+
+1. Funnier thing: Mendel and I just realized that we didn't share exactly the same view of what we built together ;-P
 
 In particular regarding the __[SmartOrderRoutingService](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Journey1/SmartOrderRoutingService.cs)__ (i.e.: our first port/adapter for me; something slightly different for Mendel...) Nice transition to present:
 
