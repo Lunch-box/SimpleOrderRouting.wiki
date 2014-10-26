@@ -143,7 +143,7 @@ In particular regarding the __[SmartOrderRoutingService](https://github.com/Lunc
 
 Attached to the YAGNI principle, I was considering our __[SmartOrderRoutingService](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Journey1/SmartOrderRoutingService.cs)__ as the first port/adapter for our SOR (a *raw C#* port/adapter on the investor-side).
 
-__Mendel__ considered it as a kind of common layer for any port/adapter (to be added) on the investor-side.
+__Mendel__ considered it as a kind of common layer that any investor port/adapter could use to access the SOR in a message friendly way.  Given that the SOR currently funnels order instruction status upates via events on investor instruction and that means that the investor instruction can't really be used as a Message/DTO.  For testing/benching purposes this could be useful for us if we want to use the SOR in-process but still use it through in a way that will resemble the way the ports/adapters will.
 
 Graphically speaking, Mendel's proposal could be represented like this. With the __[SmartOrderRoutingService](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Journey1/SmartOrderRoutingService.cs)__ port/adapter represented as the blue dashed form on the left (with 2 different interfaces pluged-in):
 
