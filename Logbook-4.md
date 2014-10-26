@@ -168,11 +168,11 @@ And in fact we quickly agreed on 3 points to be implemented, whatever how we wil
 
 Ok... Near 1 hour of lunch-whiteboard-discussion... and still no test/code written ;-(
 
-Mendel suggested that we got back to the code... and we all agreed on that ;-)
+Mendel then suggested that we got back to the code... and we all agreed on that ;-)
 
-But first things first. We all decided to update our *"next steps"* backlog file (the equivalent of Kent Beck's tiny piece of paper  while he's working). Why's that? Because we didn't have lots of remaining time to code today. Thus, it seemed important to us to secure our next session productivity (by saving us some time to re-synch on our objectives next time).
+But first things first. We all decided to update our *"next steps"* backlog file (the equivalent of Kent Beck's tiny piece of paper  while he's working). Why's that? Because we didn't have lots of remaining time to code today. Thus, it seemed important to secure our next session productivity (by saving us some time to re-synch on our objectives next time).
 
-## As a result, next steps for us will be...
+## As a result, next steps will be...
 1. To introduce the concept of (financial) instrument (mandatory to support the concept of *Market data* feeds)
 
 1. To introduce the notion of market data and the MarketData API & Port/Adapter (starting from our acceptance tests)
@@ -183,7 +183,7 @@ But first things first. We all decided to update our *"next steps"* backlog file
 
 Once these next steps written within our backlog file, we started to code by introducing the notion of *Instrument Identifier*. But quite shortly:
 
-__Ding-dong! End of the session :-( __
+__Ding-dong! End of the session :-(__
 
 As previously said in this post, here is the picture of our original whiteboard (part of it being erased before we took this snapshot):
 
