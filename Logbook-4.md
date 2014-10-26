@@ -119,7 +119,7 @@ While Tomasz was drawing his diagram (slighly different as this one, I must admi
 
 According to me, there is no need to share anything between the external public API of the SOR (on the investor-side), and what the SOR needed to play with for its external interactions with the *Markets*. I don't even want to add a coupling between those 2 different kind of port/adaper blocks (the left ones and the right ones).
 
-This is where I decided to take the pencil, and to draw the *Mendel-and-I version* of the (ports and adapters) *hexagonal architecture*. At least, that's what I thought at the time... ;-)
+In fact, I didn't really understood what Tomasz was trying to explain with his diagram (but we will see it why in few lines ;-). Anyway, this was the moment where I decided to take the pencil, and to draw the *Mendel-and-I version* of the (ports and adapters) *hexagonal architecture*. At least, that's what I thought at the time... ;-)
 
 Let's discover this:
 
@@ -133,7 +133,7 @@ Ok. All those port/adapter may share part(s) of the SOR business logic (at the c
 
 Drawing my version had 2 consequences:
 
-1. Tomasz realized that we didn't get what he wanted to explain with his diagram. He clarified then that the lines on his diagram were here to suggest a kind of pipeline with some port/adapters. According to him, the debate was much more related to the boundaries of our hexagon and where port/adapters instantiation & composition should be done.
+1. We realized that we didn't get what Tomasz wanted to explain to us with his diagram. Indeed, Tomasz explained then that the lines on his diagram were only to suggest a kind of pipeline with some port/adapters. According to him, the debate we have was much more related to the boundaries of our hexagon and where port/adapters instantiation & composition should be done.
 
 1. Funnier thing: Mendel and I just realized that we didn't share exactly the same view of what we built together ;-P
 
