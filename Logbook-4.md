@@ -95,7 +95,7 @@ In fact, it turned into to a larger discussion. Even more: into a usefull clarif
 
 ## Hexagonal architecture: are we talking about the same thing?!?  ;-)
 
-Yeah, because it was obvious: Mendel and I weren't clear enough for Tomasz and Ozgur to quickly grasp what we did last monday (and what we intended to achieve in the long run). Thus, we -as a mob- decided to take a pencil, and to go to the whiteboard for clarification.
+Yeah, because it was obvious: Mendel and I weren't enough clear so that Tomasz and Ozgur can quickly grasp what we did the day before (and what we intended to achieve in the long run). Thus, we -as a mob- decided to take a pencil, and to go to the whiteboard for clarification.
 
 Everyone then tried to explain to the others the kind of *hexagonal architecture* he was willing to implement. As you will see below, we really needed some clarifications ;-)
 
