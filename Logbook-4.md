@@ -133,7 +133,7 @@ Ok. All those port/adapter may share part(s) of the SOR business logic (at the c
 
 Drawing my version had 2 consequences:
 
-1. We realized that we didn't get what Tomasz wanted to explain to us with his diagram. Indeed, Tomasz explained then that the lines on his diagram were only to suggest a kind of pipeline with some port/adapters. According to him, the debate we have was much more related to the boundaries of our hexagon and where port/adapters instantiation & composition should be done.
+1. We all realized that we didn't get what Tomasz wanted to say with his diagram. Indeed for Tomasz, the lines on his diagram were only suggesting a kind of pipeline with some port/adapters. According to him, the interesting debate was much more related to the boundaries of our hexagon and where port/adapters instantiation & composition is done.
 
 1. Funnier thing: Mendel and I just realized that we didn't share exactly the same view of what we built together ;-P
 
