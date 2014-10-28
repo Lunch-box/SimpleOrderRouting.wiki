@@ -232,7 +232,7 @@ What do we have here...
 + __We decided to clarify our code by suffixing every Port__ type by *"Port"*
 
 + __We decided to highlight the entry point of our systems from the other (services) ports__ (because we really feel that there are 2 different kinds of *Ports and Adapters*: the ones related to the usage of the system, the others related to what the system needs to work)
- + Our SOR entry point (application level and not core domain level) should support a new *ISOREntryPoint* interface. Concretely speaking, this interface will be implemented by our existing [SmartOrderRoutingService](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Journey1/SmartOrderRoutingService.cs) (to be renamed)
+ + Our SOR entry point (application level and not core domain level) should support a new *ISOREntryPoint* interface. Concretely speaking, this interface will be implemented by our existing [SmartOrderRoutingEngine](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Journey1/SmartOrderRoutingEngine.cs) (to be renamed)
 
 
 + __Concrete Ports should never be referenced by our business logic (which should only use interfaces)__. It means here that the *OrderRoutingPort* will be manipulated by our core business logic through the *IOrderRoutingService* interface. Same applies to the *MarketDataPort* that will implement a *IMarketDataProviderService*
