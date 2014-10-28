@@ -225,7 +225,7 @@ What do we have here...
 
 + A __*Port* is responsible to__ support and make the link with a technology (here whether RESTFull HTTP, TIBCO messaging, or raw Inproc C#).
 
-+ __Its corresponding *Adapter* is responsible to__ map or adapt the DTOs or data structure from the technological side, to the ones from our business logic side (and vice-versa). 
++ __Its corresponding *Adapter* is responsible to__ map or adapt the DTOs or data structure from the technological side to the ones from our business logic side (and vice-versa). 
 
 + Graphically speaking, we represented every Port & Adapter within the same rectangle or square.
 
@@ -237,11 +237,11 @@ What do we have here...
 
 + __Concrete Ports should never be referenced by our business logic (which should only use interfaces)__. It means here that the *OrderRoutingPort* will be manipulated by our core business logic through the *IOrderRoutingService* interface. Same applies to the *MarketDataPort* that will implement a *IMarketDataProviderService*
 
-+ __We feel that there is a need for a kind of *Session* helper__ to be shared by all our *Ports and Adapters* on the left. Indeed, for every answer/event coming back from the business logic (i.e. through the ISOR...EntryPoint interface) we need them to be able to identify/filter which are the one related to their pending Investor Instructions.
++ __We feel that there is a need for a kind of *Session* helper__ to be shared by all our *Ports and Adapters* on the left. Indeed, for every answer/event coming back from the business logic (i.e. through the ISOR...EntryPoint interface) we need them to be able to track/identify/filter which are the one related to their pending Investor Instructions.
 
-We found nothing on that last point within the *Ports and Adapter* (or *Hexagonal Architecture*) literature,  and we felt that it would be interesting to clarify those implementation points to make people really using it.
+We found nothing on that last point within the *Ports and Adapter* (or *Hexagonal Architecture*) literature,  and we feel it would be interesting to clarify those implementation points to make people really using it.
 
 ## A useful clarification session
-We'll I think this is it for today. __I really have the feeling that the entire mob now is on the same page__, and be able to code what will be necessary to our major next step: __the SOR acceptance test harness__ (i.e. a console application running a SOR implementation with InProc *Market mocks* and a *MarketData feed replayer* in order to produce a latency/throughput report at the end of every runs).
+We'll I think this is it for today. __I really have the feeling that the entire mob now is on the same page regarding this *Ports and Adapters* chapter__, and be able to code what will be necessary to our major next step: __the SOR acceptance test harness__ (i.e. a console application running a SOR implementation with InProc *Market mocks* and a *MarketData feed replayer* in order to produce a latency/throughput report at the end of every runs).
 
 __I can't stand waiting for the next mob lunchbox session!__
