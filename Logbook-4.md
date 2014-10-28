@@ -188,3 +188,56 @@ __Ding-dong! End of the session :-(__
 As previously said in this post, here is the picture of our original whiteboard (part of it being erased before we took this snapshot):
 
 ![MarketsRaceConditions](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/Hegagonal-firstDraft.jpg)
+
+- - -
+
+## Day 15 (October 27th 2014)
+
+*A Logbook entry written by [@tpierrain](https://twitter.com/tpierrain)*
+
+You think we were done with the Hexagonal Architecture chapter? Naaaah! ;-P
+
+Not really surprising if we consider __[our recent discussion on twitter after my previous logbook entry](https://twitter.com/tpierrain/status/526434196731207680)__  ;-)
+
+## Hexagonal Architecture... we're not done with you (yet)!
+
+Indeed, even if we started to work on our acceptance test harness for the first time, __we quickly got back to a design discussion about:__
++ the nature of the ports and adapters to be built
++ when and where to instantiate and plug them
++ which kind of interactions to orchestrate with our business logic (at the center of our hexagon).
+
+In fact, it was the very first time we were all together in a session (Ozgur, Cyrille, Mendel, Tomasz and I) and it was really important that we were all on the same page for the upcoming dev day(s).
+
+### Hexagonal Architecture? Let's talk about "Ports and Adapters" instead
+Yeah, because the more we talk about it, the more I prefer the "*Ports & Adapters*" (new) name of the pattern. I think __it makes us focus on what's really important here__.
+
+### Isolating our business logic from any technological dependencies through ports and adapters is all that really matter after all.
+
+After minutes of discussion and white board, we stopped to draw an hexagon (original idea from Tomasz), and we collectively led to the following picture:
+
+![PortsAndAdapters](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/PortAndAdapters.jpg)
+
+What do we have here...
+
++ No more hexagonal representation, __we replaced hexagons with rectangles__
+
++ __We introduced the notion of *Host*__, responsible to instantiate and plug the ports and adapters to the business logic (represented here within the *Engine* rectangle)
+
++ A __*Port* is responsible to__ support and make the link with a technology (here whether RESTFull HTTP, TIBCO messaging, or raw Inproc C#), __its corresponding *Adapter* is responsible to__ map or adapt the DTOs or data structure from the technological side, to the ones from our business logic side (and vice-versa). Graphically speaking, we represented every Port & Adapter within the same rectangle or square.
+
++ __We decided to clarify our code by suffixing every Port__ type by *"Port"*
+
++ __We decided to highlight the entry point of our systems from the other (services) ports it needs to work with__ (because we really feel that there are 2 different kinds of *Ports and Adapters*: the ones related to the usage of the system, the others related to what the system needs to work)
+ + Our SOR entry point (application level and not core domain level) should support a new *ISOREntryPoint* interface. Concretely speaking, this interface will be implemented by our existing [SmartOrderRoutingService](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Journey1/SmartOrderRoutingService.cs) (to be renamed)
+
+
++ __Concrete Ports should never be referenced by our business logic (which should only use interfaces)__. It means here that the *OrderRoutingPort* will be manipulated by our core business logic through the *IOrderRoutingService* interface. Same applies to the *MarketDataPort* that will implement a *IMarketDataProviderService*
+
++ __We feel that there is a need for a kind of *Session* helper__ to be shared by all our *Ports and Adapters* on the left. Indeed, for every answer/event coming from the business logic (i.e. through the ISOR...EntryPoint interface) we need them to be able to identify/filter which are the one related to their pending Investor Instructions.
+
+We found nothing on that last point within the *Ports and Adapter* (or *Hexagonal Architecture*) literature,  and we felt that it would be interesting to clarify those implementation points to make people really using it.
+
+## A useful clarification session
+We'll I think this is it for today. __I really have the feeling that the entire mob now is on the same page__, and be able to code what will be necessary to our major next step: __the SOR acceptance test harness__ (i.e. a console application running a SOR implementation with InProc *Market mocks* and a *MarketData feed replayer* in order to produce a latency/throughput report at the end of every runs).
+
+__I can't stand waiting for the next mob lunchbox session!__
