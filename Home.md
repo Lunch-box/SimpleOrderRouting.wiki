@@ -65,7 +65,7 @@ You can do it through the __[#SORLunchBox](https://twitter.com/hashtag/SORLunchB
 
  + __[LogBook3](LogBook-3)__ (day 10 - day 12)
 
- + __[LogBook4](LogBook-4)__ (day 13 & 14)
+ + __[LogBook4](LogBook-4)__ (day 13 - 15 => all about the *Hexagonal Architecture* thing)
 
 Disclaimer
 ----------
