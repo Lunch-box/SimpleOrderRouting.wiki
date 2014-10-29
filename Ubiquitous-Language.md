@@ -24,6 +24,8 @@ Definitions:
 
 - __Routing Destination / Execution Venue__: means a broker, a dealer (e.g. bank) or a venue/exchange/market where we can route orders to.
 
+### Smart Order Routing (SOR)
+
 - A __"Smart" Order Routing (SOR)__ system attempts to improve the efficiency of the trading value chain __by selecting most favourable execution prices among fragmented markets/exchanges__. In other words, the SOR attempts to achieve best execution of trades while minimizing market impact. To do so, the SOR automates the selection of execution venues and methodology in order to assure best execution, systematizes the selection process, and reduce execution costs.
 
 ![SOR](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/SOR-bigPicture.jpg)
