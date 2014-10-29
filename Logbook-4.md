@@ -10,6 +10,11 @@ Topic of the day was:
 
 Hexadecimal?!? No. Hexagonal? for sure! For those that needed a recap on  __what the Hexagonal -or port and adapters- architecture is  => click [ HERE](http://tpierrain.blogspot.fr/2013/08/a-zoom-on-hexagonalcleanonion.html)__(beware: shameless bragging!!!)
 
+You may ask why here... Why are we implementing an hexagonal architecture around our current & emerging  OO business domain model? 
+
+### 'Why' is always a good question
+The reason why we need it now is because our next big deliverable is an acceptance test harness for our Smart Order Routing System (SOR). We need somehow to expose a public (contract) interface for this test harness console application to play with whatever SOR implementations we will provide afterwards (our simple OO version first, then an *LMAX-like* version, a *RX-based* one, an *F#* one, etc). We also need somehow to externalize our *Market* mockups (feed replayer, order routing market mock) so that they can be used by every SOR implementation. As you can see, __it's kinda *infrastructure* time for us (vs. domain model code)__. And since we don't want to tight any technological thing into our SOR system, the *Hexagonal Architecture* seems the best fit to keep focusing on the "inside".
+
 Ok then: let's get back to our mob thing:
 
 After having whiteboard-ed our hexagon, we identified its 3 ports and adapters:
