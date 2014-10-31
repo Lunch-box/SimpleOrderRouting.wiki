@@ -67,6 +67,8 @@ You can do it through the __[#SORLunchBox](https://twitter.com/hashtag/SORLunchB
 
  + __[LogBook4](LogBook-4)__ (day 13 - 15 => all about the *Hexagonal Architecture* thing)
 
+ + __[LogBook5](LogBook-5)__ (day 16 - ...)
+
 Disclaimer
 ----------
 Since we are doing mob programming, the identity of the commiter is not relevant (XP code collective ownership).
