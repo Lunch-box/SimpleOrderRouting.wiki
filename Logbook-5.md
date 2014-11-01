@@ -31,7 +31,7 @@ There's a bit of refactoring still left to be done especially around the IMarket
 
 As we started consuming the market data interface in the solver we realised that we needed a buffer between the market data feeds for a selection of markets and the Solver.  We implemented this as the MarketSnapshotProvider.
 
-Ding-dong! End of the session :-(
+**Ding-dong! End of the session :-(**
 
 The project is building and most of the tests are passing - it would have been great to have another 15 minutes or so to tie up a few loose ends but it will have to wait for next time.
 
