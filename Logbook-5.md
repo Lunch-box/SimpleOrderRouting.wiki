@@ -1,16 +1,16 @@
-## Day 16 (October 29th 2014)
+# Day 16 (October 29th 2014)
 
-_A Logbook entry written by @mendelmonteiro_
+__*A Logbook entry written by [@MendelMonteiro](https://twitter.com/MendelMonteiro)*__
 
 Thomas, Tomasz and I were present for this session.
 
-#More hexagonal discussions
+## More hexagonal discussions
 
 We started the session with the objective of getting our test harness to actually test something a little more realistic (i.e. where we could interact not only with the investor but also with the markets).  We took a little detour when we came back to talking about the meaning and responsibilities of a port/adapter.  We finally agreed that the port part handles all the transport related functionality whilst the adapter part handles the conversion to the DTOs expected by the interfaces exposed by the domain.
 
 We also hashed out exactly where we were going to box off the SOR in terms of what would be re-implemented in each of our target languages/frameworks/patterns (i.e. F#, Michonne, Disruptor, etc...).  We agreed that we wanted to include all of the inner domain hexaqon in the interchangeble part which means the implementations would directly expose or consume the interfaces which bound the domain.
 
-#Let's push things forward
+## Let's push things forward
 
 My fingers were getting a little itchy by this stage so I proposed that we keep our momentum up by advancing on the market facing interfaces.
 
@@ -23,7 +23,7 @@ The responsibilities got condensed down into the following interfaces:
   - Market data for an instrument - ICanReceiveMarketData
   - Placing an order on a market - ICanRouteOrders
 
-#Furious coding
+## Furious coding
 
 As we started changing the unit tests to inject these interfaces into the SOR and then start using them in the SOR we realised that the changes were going to be fairly significant and that we were going to be hard pressed to finish them in the 45 minutes that remained.  We kept the interfaces as clean and as granular as possible whilst being as expedient/naive as possible in their implementations.
 
@@ -36,3 +36,86 @@ As we started consuming the market data interface in the solver we realised that
 The project is building and most of the tests are passing - it would have been great to have another 15 minutes or so to tie up a few loose ends but it will have to wait for next time.
 
 As I'm heading off to greener pastures this will be my last contribution to the on-site sessions but hopefully it won't be too long before there's a stable API up that I can use to implement my version of the SOR :)
+
+- - -
+
+# Day 17 (November 3rd 2014)
+
+__*A Logbook entry written by [@tpierrain](https://twitter.com/tpierrain)*__
+
+## "Hey guys, you have to keep in mind that we are in the middle of a refactoring right now..."
+
+... was my first disclaimer when we started our session with Cyrille, Ozgur and Tomasz.
+
+Indeed. Mendel starting a new job elsewhere today, I was the only remaining *ambassador* for what we quickly did last Wednesday.
+
+*"Hey guys, you have to keep in mind that we are in the middle of a refactoring right now... ... there are many flaws to fix or refactor, but let's do that only once all our acceptance tests will be green again. Ok?"*
+
+Even if I repeated it louder, I couldn't get the full attention of the mob. Cyrille in particular, was really bothered by the fact that we added so many new interfaces and concrete types, increasing the complexity of the solution (i.e. IMarket, IProvideMarkets, ICanReceiveMarketData, ICanRouteOrders, MarketSnapshot, MarketSnapshotProvider, MarketDataProvider, etc).
+
+He was __jumping into the code  in a stroboscopic mode __(i.e. executing 25-per-second "Cltr-Alt" within Visual Studio), trying to understand why we still had 2 failing acceptance tests:
+
++ the one checking that our MarketSweepExecution strategy is executing the appropriated quantities on the Markets
+
++ and the one ensuring our SOR is discarding any Market after 3 failures)
+
+Yes, Cyrille was trying to figure out by himself & through the code the reasons why we now have this... and that... and this... and...
+
+![goodman](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/goodmanpistoff.jpg)
+
+__I must admit here that I've sweated for a while (with all mob's questions on me)__. Once in a while, I was painfully trying to re-sync myself into this new code to help my mates to grasp what was in front of our eyes. But without the keyboard, I never succeeded to follow the code path to the end in order to sustain my explanation (remember Cyrille's stroboscopic mood? ;-)
+
+Anyway. We all decided to take a breath, and to calm down...
+
+### Some simplification first
+We walked away through the SOR code and __we decided to simplify everything -on the fly- that prevented us to easily understand the code & why our tests were failing__.
+
+First, we got rid of the *ExternalMarket* property (of *IMarket* type) on the *Market* concrete class. This *IMarket* interface was really disrupting the mob:
+
+1. Its name was too generic (we should have named it *IMarketIdentifier* instead).
+
+1. It was an empty interface (for now), only used as a marker
+
+__Once this crazy bitch/awkward property gone, the concentration of the mob went to normal ;-)__ and it was easier for us to focus on the essential part:
+
+### The bug
+
+After few more researches, we found that the recently introduced *MarketSnapshotProvider* type  (responsible to provide a market data state-of-the-world: {prices, quantities} to the *IInvestorInstructionSolver*) was bugged.
+
+Indeed, instead of keeping a reference on the provided *Market* instance (as arguments), the *MarketSnapshotProvider* was keeping a reference on a *new Market()* instance (something Mendel and I have quickly added while trying to make the solution building before the end of the session). Here is the bugged code:
+
+    public MarketSnapshotProvider(IEnumerable<IMarket> marketsToWatch, ICanReceiveMarketData canReceiveMarketData)
+    {
+        canReceiveMarketData.InstrumentMarketDataUpdated += this.InstrumentMarketDataUpdated;
+        foreach (var market in marketsToWatch)
+        {
+            this._lastMarketUpdates[market] = new MarketInfo(new Market()); // bug: birth of a clone here ;-(
+            canReceiveMarketData.Subscribe(market);
+        }
+    }
+
+__In that condition, impossible for this *MarketSnapshotProvider* to update the proper & original *Market* instances (for quantity) => it was working with clones!!!__.
+
+You don't see it, but another code downstairs on the *MarketSnapshotProvider* was copying the original *Market* prices and quantities on those clones he was about to work with for the upcoming session.
+
+In that context, only the clones of those Market instances were updated. __Too bad for the acceptance tests that was checking the quantities on the original *Market* instances...unchanged ;-(__
+
+*"But hey guys, did I told you to keep in mind that we were in the middle of a refactoring right now?!?"*
+
+;-P
+
+## As a conclusion
+
+### Few findings
+I would say that __we probably introduced too many changes (i.e. too many interfaces added) in a raw last Wednesday__, making our refactoring a little bit too ambitious regarding the remaining time we had. This constraint led us to a *CodeFuria* that introduced some extra (even temporary) complexity. Something awkward and complex enough for the mob to face difficulties to understand and to troubleshoot it (I must say here that our twice-a-week-2-hours-sessions don't help here => context switch in our brains).
+
+Another finding here is that __we should have introduced our integration point interfaces sooner (ICanRouteOrders, IInvestorService, ICanReceiveMarketData)__. Probably since the beginning. There is somehow a difference between YAGNI and YAGNI ;-)
+
+__Also, the importance of the names within our code__. Here, a simple (and empty) *IMarket* completely disrupted the mob (everyone projecting his own ideas behind it, and couldn't see where everyone else wanted to go to).
+
+### For the next time
+We decided that we will continue our integration point (interface) extraction, by moving our *Market* concrete type outside our current project.
+
+__I also suggested that we rename our --*Ports* types to --*Adapters* ones to follow the Hexagonal Architecture convention suggested by Tomasz__ (you were right pal)
+
+TBC...
