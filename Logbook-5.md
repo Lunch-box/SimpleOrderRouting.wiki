@@ -53,7 +53,7 @@ Indeed. Mendel starting a new job elsewhere today, I was the only remaining *amb
 
 Even if I repeated it louder, I couldn't get the full attention of the mob. Cyrille in particular, was really bothered by the fact that we added so many new interfaces and concrete types, increasing the complexity of the solution (i.e. IMarket, IProvideMarkets, ICanReceiveMarketData, ICanRouteOrders, MarketSnapshot, MarketSnapshotProvider, MarketDataProvider, etc).
 
-He was __jumping into the code  in a stroboscopic mode __(i.e. executing 25-per-second "Cltr-Alt" within Visual Studio), trying to understand why we still had 2 failing acceptance tests:
+He was __jumping into the code  in a stroboscopic mode__ (i.e. executing 25-per-second "Cltr-Alt" within Visual Studio), __trying to understand why we still had 2 failing acceptance tests:__
 
 + the one checking that our MarketSweepExecution strategy is executing the appropriated quantities on the Markets
 
@@ -76,13 +76,17 @@ First, we got rid of the *ExternalMarket* property (of *IMarket* type) on the *M
 
 1. It was an empty interface (for now), only used as a marker
 
+1. The *Market* type could have been implemented it directly
+
 __Once this crazy bitch/awkward property gone, the concentration of the mob went to normal ;-)__ and it was easier for us to focus on the essential part:
 
 ### The bug
 
 After few more researches, we found that the recently introduced *MarketSnapshotProvider* type  (responsible to provide a market data state-of-the-world: {prices, quantities} to the *IInvestorInstructionSolver*) was bugged.
 
-Indeed, instead of keeping a reference on the provided *Market* instance (as arguments), the *MarketSnapshotProvider* was keeping a reference on a *new Market()* instance (something Mendel and I have quickly added while trying to make the solution building before the end of the session). Here is the bugged code:
+Indeed, instead of keeping a reference on the provided *Market* instance (as arguments), the *MarketSnapshotProvider* was keeping a reference on a *new Market()* instance (something Mendel and I have quickly added while trying to make the solution building before the end of the session). 
+
+Here is the bugged code:
 
     public MarketSnapshotProvider(IEnumerable<IMarket> marketsToWatch, ICanReceiveMarketData canReceiveMarketData)
     {
@@ -107,15 +111,15 @@ In that context, only the clones of those Market instances were updated. __Too b
 ## As a conclusion
 
 ### Few findings
-I would say that __we probably introduced too many changes (i.e. too many interfaces added) in a raw last Wednesday__, making our refactoring a little bit too ambitious regarding the remaining time we had. This constraint led us to a *CodeFuria* that introduced some extra (even temporary) complexity. Something awkward and complex enough for the mob to face difficulties to understand and to troubleshoot it (I must say here that our twice-a-week-2-hours-sessions don't help here => context switch in our brains).
+I would say that __we probably introduced too many changes (i.e. too many interfaces added) in a raw last Wednesday__, making our refactoring a little bit too ambitious regarding the remaining time we had. This constraint led us to a *CodeFuria* that introduced some extra (even temporary) complexity and debt. Something awkward and complex enough for the mob to face difficulties to understand and to troubleshoot it (I must say here that our twice-a-week-2-hours-sessions don't help here => context switch in our brains).
 
-Another finding here is that __we should have introduced our integration point interfaces sooner (ICanRouteOrders, IInvestorService, ICanReceiveMarketData)__. Probably since the beginning. There is somehow a difference between YAGNI and YAGNI ;-)
+Another finding here is that __we should have introduced our integration point interfaces sooner (ICanRouteOrders, IInvestorService, ICanReceiveMarketData)__. Probably since the beginning. There is somehow a difference between YAGNI and YAGNI... ;-)
 
 __Also, the importance of the names within our code__. Here, a simple (and empty) *IMarket* completely disrupted the mob (everyone projecting his own ideas behind it, and couldn't see where everyone else wanted to go to).
 
 ### For the next time
 We decided that we will continue our integration point (interface) extraction, by moving our *Market* concrete type outside our current project.
 
-__I also suggested that we rename our --*Ports* types to --*Adapters* ones to follow the Hexagonal Architecture convention suggested by Tomasz__ (you were right pal)
+__I also suggested that we rename our --*Ports* types to --*Adapters* ones to follow the Hexagonal Architecture convention suggested by Tomasz__ (you were right pal... ;-)
 
-TBC...
+TBC
