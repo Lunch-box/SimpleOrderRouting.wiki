@@ -115,7 +115,7 @@ I would say that __we probably introduced too many changes (i.e. too many interf
 
 Another finding here is that __we should have introduced our integration point interfaces sooner (ICanRouteOrders, IInvestorService, ICanReceiveMarketData)__. Probably since the beginning. There is somehow a difference between YAGNI and YAGNI... ;-)
 
-__Also, the importance of the names within our code__. Here, a simple (and empty) *IMarket* completely disrupted the mob (everyone projecting his own ideas behind it, and couldn't see where everyone else wanted to go to).
+__Also, the impact of the names within our code__. Here, a simple (and empty) *IMarket* completely disrupted the mob (everyone projecting his own ideas behind it, and couldn't see where everyone else wanted to go to).
 
 ### For the next time
 We decided that we will continue our integration point (interface) extraction, by moving our *Market* concrete type outside our current project.
