@@ -125,3 +125,22 @@ We decided that we will continue our integration point (interface) extraction, b
 __I also suggested that we rename our --*Ports* types to --*Adapters* ones to follow the Hexagonal Architecture convention suggested by Tomasz__ (you were right pal... ;-)
 
 TBC
+
+### Cyrille's take on this, or what it takes to make me **strobotospic**
+__*A Logbook comment by [@cyrdup](https://twitter.com/cyrdup)*__
+As I did not attend the previous session, I took the keyboard, making my duty to fix the two red tests. I assumed this was the fastest way for me to resynch with the project.
+
+Oh boy was I right, but what I did not anticipate was how many changes did happen in a single session. The failing test's objective was to ensure the SOR used a weighted average algorithm for execution. My initial idea was the algorithm got somehow disrupted by the on going refactoring. **I was wrong**.
+But looking and the code and debugging it confirmed the algo was indeed intact. But the the result ***was not consistent***.
+
+Browing through the code at the speed of sound (stroboscoping as @tpierrain aptly described) revealed that several interfaces have been __added__ as well as new classes. Something was definitely fishy here.
+It dawned to me: what I saw was not refactoring in a TDD sense, it was an on going redesign effort.
+
+Shortcuts have been taken, assumptions have been translated into code. Basically, risks have been taken, and they have bitten back: invariants were broken, entities were duplicated, states were corrupted. And fixing those was going to be painful.
+
+Here are the mistakes I identified:
+- clumsy refactoring: interfaces were **added** instead of being **extracted** from existing implementation. As such, they came with assumptions, a significant refactoring effort and therefore a long tunnel effect before returning to a stable code
+- TDD violations: behaviour was added directly to the implementation, instead of being captured in tests first. The effect was it was not possible to assess the current behaviour as being the expected one, or not.
+- Late interface identification: the market class is a mock class.But as we did not extract the target interface, it was possible for the code to use methods/properties necessary to control the mock. Hence, it was possible to alter its state unexpectedly.
+
+That being said, I need to rest now.
