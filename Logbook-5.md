@@ -51,13 +51,13 @@ Indeed. Mendel starting a new job elsewhere today, I was the only remaining *amb
 
 *"Hey guys, you have to keep in mind that we are in the middle of a refactoring right now... ... there are many flaws to fix or refactor, but let's do that only once all our acceptance tests will be green again. Ok?"*
 
-Even if I repeated it louder, I couldn't get the full attention of the mob. Cyrille in particular, was really bothered by the fact that we added so many new interfaces and concrete types, increasing the complexity of the solution (i.e. IMarket, IProvideMarkets, ICanReceiveMarketData, ICanRouteOrders, MarketSnapshot, MarketSnapshotProvider, MarketDataProvider, etc).
+Even if I repeated it louder, I couldn't get the full attention of the mob. Cyrille in particular, was really bothered by the fact that we added so many new interfaces and concrete types, increasing the overall complexity of the solution (i.e. IMarket, IProvideMarkets, ICanReceiveMarketData, ICanRouteOrders, MarketSnapshot, MarketSnapshotProvider, MarketDataProvider, etc).
 
 He was __jumping into the code  in a stroboscopic mode__ (i.e. executing 25-per-second "Cltr-Alt" within Visual Studio), __trying to understand why we still had 2 failing acceptance tests:__
 
 + the one checking that our MarketSweepExecution strategy is executing the appropriated quantities on the Markets
 
-+ and the one ensuring our SOR is discarding any Market after 3 failures)
++ and the one ensuring our SOR is discarding any Market after 3 failures
 
 Yes, Cyrille was trying to figure out by himself & through the code the reasons why we now have this... and that... and this... and...
 
