@@ -98,7 +98,7 @@ Here is the bugged code:
         }
     }
 
-__In that condition, impossible for this *MarketSnapshotProvider* to update the proper & original *Market* instances (for quantity) => it was working with clones!!!__.
+__In that condition, impossible for this *MarketSnapshotProvider* to update the proper & original *Market* instances (for quantity) => it was working with *Market* clones!!!__.
 
 You don't see it, but another code downstairs on the *MarketSnapshotProvider* was copying the original *Market* prices and quantities on those clones he was about to work with for the upcoming session.
 
