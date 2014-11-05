@@ -102,7 +102,7 @@ __In that condition, impossible for this *MarketSnapshotProvider* to update the 
 
 You don't see it, but another code downstairs on the *MarketSnapshotProvider* was copying the original *Market* prices and quantities on those clones he was about to work with for the upcoming session.
 
-In that context, only the clones of those Market instances were updated. __Too bad for the acceptance tests that was checking the quantities on the original *Market* instances...unchanged ;-(__
+In that context, only the clones of those Market instances were updated. __Too bad for the acceptance tests that was checking the remaining quantities on the original *Market* instances. Because here the original *Market* instances were untouched, despite the fact that our SOR received the proper execution events! (from the Market clones actually ;-(__
 
 *"But hey guys, did I told you to keep in mind that we were in the middle of a refactoring right now?!?"*
 
