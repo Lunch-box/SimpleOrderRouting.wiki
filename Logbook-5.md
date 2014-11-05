@@ -65,6 +65,8 @@ Yes, Cyrille was trying to figure out by himself & through the code the reasons 
 
 __I must admit here that I've sweated for a while (with all mob's questions on me)__. Once in a while, I was painfully trying to re-sync myself into this new code to help my mates to grasp what was in front of our eyes. But without the keyboard, I never succeeded to follow the code path to the end in order to sustain my explanation (remember Cyrille's stroboscopic mood? ;-)
 
+### But to be honest, I was kinda lost and dizzy too in front of our non-refactored code...
+
 Anyway. We all decided to take a breath, and to calm down...
 
 ### Some simplification first
