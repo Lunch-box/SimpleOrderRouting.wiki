@@ -157,7 +157,7 @@ __*A Logbook comment on comment ;-) by [@tpierrain](https://twitter.com/tpierrai
 Thanks Cyrille for your comment on day 17.
 
 
-Refactoring, redesigning,... I won't argue too much on this, but since we didn't change any of the existing contracts illustrated by our acceptance tests (i.e. system behavours), I see nothing but ol' classic TDD things here (RED, GREEN, __we were here>__ REFACTOR __<we were here__).
+Refactoring, redesigning,... I won't argue too much on this, but my mother and Martin Fowler always told me that if I don't change any of the existing behaviour/contract for the system, I could call it: "Refactoring". Here, our existing contracts being illustrated by our acceptance tests (i.e. system behavours), I see nothing but ol' classic TDD things (RED, GREEN, __we were here>__ REFACTOR __<we were here__).
 
 But I agreed on the fact that we probably introduced too many changes in a raw (the notion of snapshot in particular). We clearly missed an occasion to execute smaller baby steps in the process.
 
