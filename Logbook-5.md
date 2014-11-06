@@ -126,8 +126,12 @@ __I also suggested that we rename our --*Ports* types to --*Adapters* ones to fo
 
 TBC
 
+- - -
+
 ### Cyrille's take on this, or what it takes to make me **strobotospic**
+
 __*A Logbook comment by [@cyrdup](https://twitter.com/cyrdup)*__
+
 As I did not attend the previous session, I took the keyboard, making my duty to fix the two red tests. I assumed this was the fastest way for me to resynch with the project.
 
 Oh boy was I right, but what I did not anticipate was how many changes did happen in a single session. The failing test's objective was to ensure the SOR used a weighted average algorithm for execution. My initial idea was the algorithm got somehow disrupted by the on going refactoring. **I was wrong**.
