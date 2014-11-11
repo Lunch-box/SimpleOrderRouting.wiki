@@ -165,6 +165,6 @@ Regarding how we were extracting those new interfaces now, let me clarify a litt
 
 #### Changing the internal structure of our SOR *blackbox* by splitting  responsibilities of our *Market* concrete type in 2 categories/interfaces -wherever it was used- was our initial intent.
 
-The 2 interfaces being: *ICanReceiveMarketData* & *ICanRouteOrders*, we were trying to make them emerging from the underbelly of the SOR.
+The 2 interfaces being: *ICanReceiveMarketData* & *ICanRouteOrders*, we were trying to make them emerging from the underbelly of the SOR. Adding on-the-fly members to them from every location we had in our code related to whether market data retrieval or order routing.
 
 Again for us, it was nothing but changing the internal structure of the code. And since the external contract was almost unchanged: we didn't introduced any white-box tests during our attempt to make it build (and GREEN) in the very short remaining time.
