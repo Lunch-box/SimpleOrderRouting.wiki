@@ -34,7 +34,7 @@ Ok. If our first Adapter was relying on a middleware instead of a pure & simple 
 
 ### History of DTOs
 
-We don't want to rely on an external middleware solution, but isn't akward to have a Send() method accepting multiple DTOs as argument like this:
+We don't want to rely on an external middleware solution. But isn't awkward to have a Send() method accepting multiple DTOs as argument like this:
 
     public void Send(InvestorInstructionIdentifierDto instructionIdentifierDto, InvestorInstructionDto instruction)
 
@@ -72,7 +72,8 @@ To a more functional version:
 
 But since we realized this re-design would be impactful, we decided to introduce a temporary sor.Subscribe(identifier, lambdaWhenExecuted, lambdaWhenFailed); method as an intermediate step.
 
-In fact, we had to stop before all our acceptance tests were fixed.
-Next time, we will finish this major change.
+In fact, we had to stop before all our acceptance tests were fixed. We had just enough time to make it build, but with some // TODO scattered in the process. 
 
-We also said to ourselves that it would be important to timebox our Journey1 so that we can re-focus on priorities once this code simplification achieved.
+One-hour-and-a-half sessions are really short... We will end this major change during the next session.
+
+We also said to ourselves that it would be important to timebox our Journey1 so that we can re-focus on priorities once this code simplification achieved. Let's try to finish our test harness before XMas...
