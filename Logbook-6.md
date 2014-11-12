@@ -58,7 +58,8 @@ Those 3 points led us to replace our previous .NET events on the InvestorInstruc
 
 From:
 
-    var instruction = sor.CreateInvestorInstruction(identifier, ...details...);
+    var identifierDto = sor.RequestUniqueIdentifier();
+    var instruction = sor.CreateInvestorInstruction(identifierDto, ...details...);
     instruction.Executed += lambdaWhenExecuted;
     instruction.Failed += lambdaWhenFailed;
 
@@ -66,7 +67,7 @@ From:
 
 To a more functional version:
 
-    var instructionDto = new InvestorInstructionDto(new identifier(), ...details...);
+    var instructionDto = new InvestorInstructionDto(new identifierDto(), ...details...);
 
     sor.Route(instructionDto , lambdaWhenExecuted, lambdaWhenFailed);
 
