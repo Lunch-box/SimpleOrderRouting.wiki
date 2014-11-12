@@ -24,7 +24,7 @@ But for sure, __this made me think to rename this NFluent check to a more explic
 
 ### Our mantra for the day? Simplification
 
-Following some of our previous hexagonal architecture discussion, we started to rename the SmartOrderRoutingRawInproc__Port__ type to a more appropriated: SmartOrderRoutingRawInproc__Adapter__.
+Following some of our previous hexagonal architecture discussion, we started to rename the SmartOrderRoutingRawInproc __Port__ type to a more appropriated: SmartOrderRoutingRawInproc __Adapter__.
 
 By the way, was it relevant for this Adapter class to expose an interface? Not really. => ciao ISmartOrderRoutingRawInprocPort...
 
@@ -38,7 +38,7 @@ We don't want to rely on an external middleware solution, but isn't akward to ha
 
     public void Send(InvestorInstructionIdentifierDto instructionIdentifierDto, InvestorInstructionDto instruction)
 
-? Since we usually received one DTO per method call, it seemed more relevant to us to modify the Send() method like this:
+Since we usually received one DTO per method call, it seemed more relevant to us to modify the Send() method like this:
 
     public void Send(InvestorInstructionDto instruction)
 
@@ -49,8 +49,7 @@ This was what we did then, continuing our refactoring session. Refactoring? Nah!
 Tomasz wanted to simplify even more by replacing the InvestorInstructionIdentifierDto type with a simple long value, but I advocated to keep it for a while in order to maintain our baby steps, but also because this class was today responsible to maintain the uniqueness of the investor's requests identifiers.
 
 ### Smoothly migrating from .NET events to callbacks
-In __[day 15](https://github.com/Lunch-box/SimpleOrderRouting/wiki/Logbook-4#day-15-october-27th-2014)
-__, we all identified the need for a session helper/manager. A kind of logic to prevent any Investor from being flooded by the SOR with other investors' execution events.
+In __[day 15](https://github.com/Lunch-box/SimpleOrderRouting/wiki/Logbook-4#day-15-october-27th-2014)__ , we all identified the need for a session helper/manager. A kind of logic to prevent any Investor from being flooded by the SOR with other investors' execution events.
 
 Also: the more Tomasz & I were observing our SOR API, the more we wanted it to embrace a Functional approach rather than an Object Oriented one.  
 Last but not least, we were not very pleased to expose our *InvestorInstruction* type outside the SOR domain landscape.
