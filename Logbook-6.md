@@ -56,7 +56,7 @@ Last but not least, we were not very pleased to expose our *InvestorInstruction*
 
 Those 3 points led us to replace our previous .NET events on the InvestorInstruction instances (Executed & Failed) by a callback-based approach.
 
-From:
+We changed from this former SOR usage:
 
     var identifierDto = sor.RequestUniqueIdentifier();
     var instruction = sor.CreateInvestorInstruction(identifierDto, ...details...);
@@ -65,7 +65,7 @@ From:
 
     sor.Route(investorInstruction);
 
-To a more functional version:
+To this more *functional* one:
 
     var instructionDto = new InvestorInstructionDto(new identifierDto(), ...details...);
 
@@ -73,7 +73,7 @@ To a more functional version:
 
 But since we realized this re-design would be impactful, we decided to introduce a temporary sor.Subscribe(identifier, lambdaWhenExecuted, lambdaWhenFailed); method as an intermediate step.
 
-In fact, we had to stop before all our acceptance tests were fixed. We had just enough time to make it build, but with some // TODO scattered in the process. 
+In fact, we had to stop before all our acceptance tests were fixed. We just had enough time to make it build, but with some // TODO scattered in the process. 
 
 One-hour-and-a-half sessions are really short... We will end this major change during the next session.
 
