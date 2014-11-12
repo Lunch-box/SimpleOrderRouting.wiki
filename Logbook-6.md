@@ -66,9 +66,9 @@ From:
 
 To a more functional version:
 
-    var investorInstructionDto = new InvestorInstructionDto(new identifier(), ...details...);
+    var instructionDto = new InvestorInstructionDto(new identifier(), ...details...);
 
-    sor.Route(investorInstructionDto, lambdaWhenExecuted, lambdaWhenFailed);
+    sor.Route(instructionDto , lambdaWhenExecuted, lambdaWhenFailed);
 
 But since we realized this re-design would be impactful, we decided to introduce a temporary sor.Subscribe(identifier, lambdaWhenExecuted, lambdaWhenFailed); method as an intermediate step.
 
