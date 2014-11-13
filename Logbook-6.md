@@ -78,3 +78,49 @@ In fact, we had to stop before all our acceptance tests were fixed. We just had 
 One-hour-and-a-half sessions are really short... We will end this major change during the next session.
 
 We also said to ourselves that it would be important to timebox our Journey1 so that we can re-focus on priorities once this code simplification achieved. Let's try to finish our test harness before XMas...
+
+- - -
+# Day 19 (November 12th 2014)
+
+__*A Logbook entry written by [@tpierrain](https://twitter.com/tpierrain)*__
+
+I'm warning you: this will probably the shortest SOR *logbook entry* ever.
+
+Yes tonight I'm sick. I'm tired. And today session only lasted 1 hour and 15 minutes (lunch included).
+So let's do it quickly!   ;-)
+
+## Today we fixed all the broken tests
+Last Monday, Tomasz and I didn't finished our redesigning session. We also let tons of broken tests in the process (developping at lunch time is really short).
+
+Thus today we fixed. Ozgur, Cyrille, Tomasz and I fixed the whole tests. But it took us some times to troubleshoot...
+
+Following Murphy's law, my laptop also experienced new and unexpected lags that slowed down us in almost every move ;-(
+
+## ... and we continued to talk about DTOs
+Yes. In the mean time we continued to talk and to sketch about *Adapters*, but mostly about where you should (and shouldn't) find *DTO* types in your *hexagonal architecture*.
+
+Now I like to split the hexagonal architecture in 3 parts:
+
+1. the inside (application use cases + core domain)
+
+1. the outside
+
+1. and the *Adapters'* limbo...
+
+__Data Transfer Object (DTO) pattern is really about network optimization__. Instead of using chatty interactions with lots of small data structures, we reduce the number of calls. To do so, we are using *"an object (the DTO) that aggregates all the data that would have been transferred by the several calls (in one call only)."* (source: Wikipedia)
+
+For me DTO should belong to *the outside world*, but also to the *Adapters' limbo*... Not the *inside world*! In some cases, you may even have different kinds of DTOs for the same system, depending on middleware technologies you are using.
+
+### It's the Adapters responsibility to make the link and to map the DTOs world of *the outside*, with the POCOs/POJOs world of *the inside*.
+
+My (little) concern for today was to find DTOs within *"the inside"* (i.e. our application use cases layer => __[ISmartOrderRoutingEntryPoint](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Journey1/ISmartOrderRoutingEntryPoint.cs)__ and the core domain).
+
+But after discussion with the crew, I admitted that adding a mapping here was probably not today's priority.
+
+Cyrille also highlighted that we will sill need something like a session helper for every *Adapter* to be able to connect the proper socket/context/client when events or callbacks will be called by "the inside" of the hexagon. Something that we clearly not implemented yet.
+
+Damn! Didn't I said that this logbook entry would be short?!? Time to conclude.
+
+Our last action for this short session was to realize that our __[SmartOrderRoutingRawInprocAdapter](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Journey1/Infrastructure/SmartOrderRoutingRawInprocAdapter.cs)__ were not really tested anymore. The only test usage for it is from our TestHarness.
+
+To be improved next thus, among other things...
