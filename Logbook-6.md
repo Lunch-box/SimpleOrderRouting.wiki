@@ -89,8 +89,13 @@ I'm warning you: this will probably the shortest SOR *logbook entry* ever.
 Yes tonight I'm sick. I'm tired. And today session only lasted 1 hour and 15 minutes (lunch included).
 So let's do it quickly!   ;-)
 
-## Today we fixed all the broken tests
-Last Monday, Tomasz and I didn't finished our redesigning session. We also let tons of broken tests in the process (developping at lunch time is really short).
+## Today we started to fix all the broken tests
+
+No. Today we started our session by watching __["WAT", a funny 4 min talk by Gary Bernhardt](https://www.destroyallsoftware.com/talks/wat)__ that Cyrille found on twitter this morning. Excellent warm-up for the cheeks ;-)
+
+Then, we fixed all the broken tests.
+
+Indeed, Tomasz and I didn't finished our redesigning session last monday. We also let tons of broken tests in the process (developping at lunch time is really short).
 
 Thus today we fixed. Ozgur, Cyrille, Tomasz and I fixed the whole tests. But it took us some times to troubleshoot...
 
@@ -117,7 +122,7 @@ My (little) concern for today was to find DTOs within *"the inside"* (i.e. our a
 
 But after discussion with the crew, I admitted that adding a mapping here was probably not today's priority.
 
-Cyrille also highlighted that we will sill need something like a session helper for every *Adapter* to be able to connect the proper socket/context/client when events or callbacks will be called by "the inside" of the hexagon. Something that we clearly not implemented yet.
+Cyrille also highlighted that we will sill need something like a session helper for every *Adapter* to be able to connect the proper socket/context/client when events or callbacks will be called by "the inside" of the hexagon. Something that we clearly not implemented yet (YAGNI). But something to keep in mind for the future.
 
 Damn! Didn't I said that this logbook entry would be short?!? Time to conclude.
 
