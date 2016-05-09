@@ -7,6 +7,7 @@ Our exploration will be mostly based on Object Oriented language like C# because
 ## This wiki hosts all information about this project, but mostly the result of our iterative __domain distillation__ (DDD).
 
 This wiki hosts all information about this project, but mostly the result of our iterative __domain distillation__ (see. DDD). In particular:
++ __[SOR in a nutshell](SOR-nutshell)__
 + __[The ubiquitous language](Ubiquitous-Language)__ of the project (including SOR definition)
 + The result of our iterative __[Domain Distillation](Domain-distillation)__
 
