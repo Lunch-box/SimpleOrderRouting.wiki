@@ -14,8 +14,8 @@ I'd like to add few...
 
 ## Disclaimers:
 + The #SORlunchbox project is quite young and immature implementation. As of today:
-+ It support 1 financial instrument only
-+ Even if it's event driven, the code is mainly synchronous ;-(next step will be to make it reactive and thus asynchronous)
-+ Watch only the CSharp code since the FSharp version is even younger
+ + It support 1 financial instrument only
+ + Even if it's event driven, the code is mainly synchronous ;-(next step will be to make it reactive and thus asynchronous)
+ + Watch only the CSharp code since the FSharp version is even younger
 
 
