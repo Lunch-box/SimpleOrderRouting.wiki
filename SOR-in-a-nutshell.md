@@ -7,4 +7,4 @@
 
 ![SOR5](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/5feet.jpg)
 
-In blue, you have both the Infrastructure code (the __SimpleOrderRouting.Infra__ assembly) and some external dependency (the __OtherTeam.StandardizedMarketGatewayAPI__ assembly). In black: the domain code (the __SimpleOrderRouting.Domain__ assembly).
+In blue, you have both the Infrastructure code (the __SimpleOrderRouting.Infra__ assembly) and some external dependency (the __OtherTeam.StandardizedMarketGatewayAPI__ assembly that embedds both the Market APIs and a very simple Market logic to mock the Market venues). In black: the domain code (the __SimpleOrderRouting.Domain__ assembly).
