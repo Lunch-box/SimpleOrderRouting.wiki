@@ -23,7 +23,7 @@ I'd like to add few...
 
 + Watch only the CSharp code since the FSharp version is even younger
 
-Ok. That being said, we can now having a look at the code. I strongly recommend you to start by watching the [SorAcceptanceTests](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Tests/SorAcceptanceTests.cs)
+Ok. That being said, we can now having a look at the code. I strongly recommend you to start by watching the __[SorAcceptanceTests](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Tests/SorAcceptanceTests.cs)__
 
 Hope this will clarify what Hexagonal Architecture is and how it articulates.
 
