@@ -16,7 +16,7 @@ I'd like to add few...
 + The #SORlunchbox project is quite young and immature implementation (it's just a beginning). As of today:
  + It support 1 financial instrument only (implicit within the code ;-(
  + Even if it's event driven, the code is mainly synchronous ;-(next step will be to make it reactive and thus asynchronous)
- + There are many missing opportunity to use proper Value types (i.e. to replace all the *decimal prices* (primitive obsession) with an Amount type embedding the currency for instance)
+ + There are many missing opportunities to use proper Value types (i.e. to replace all the *decimal prices* (primitive obsession) with an Amount *Value type* embedding the currency for instance)
  + ...
 
 + Watch only the CSharp code since the FSharp version is even younger
