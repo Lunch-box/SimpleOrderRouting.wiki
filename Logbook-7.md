@@ -8,7 +8,7 @@ After few debates on twitter and a blog post to clarify why Hexagonal Architectu
 I took me few days since I could only work on it during the transports (metro, train,...) and few early mornings but it is almost ready now. I also draw some sketches to present __[what the SOR is in a nutshell and to present the hexagonal architecture - the projects](SOR-in-a-nutshell)__.
 
 Before someone is telling me: 
-![xkcd](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/dutty_calls.png)
+![xkcd](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/duty_calls.png)
 
 I'd like to add few...
 
