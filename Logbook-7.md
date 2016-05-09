@@ -5,7 +5,9 @@ __*A Logbook entry written by [@tpierrain](https://twitter.com/tpierrain)*__
 ## My refactoring journey towards Hexagonal Architecture
 After few debates on twitter and __[a blog post to clarify why Hexagonal Architecture != Layers](http://tpierrain.blogspot.fr/2016/04/hexagonal-layers.html)__ in my opinion, I decided to show an example of code to the community in order to continue the discussion. Since I'm not allowed to push some code outside my company, I started to reawaken the #SORLunchBox pet project to make it hexagonal.
 
-I took me few days since I could only work on it during the transports (metro, train,...) and few early mornings but it is almost ready now. I also draw some sketches to present __[what the SOR is (25,000 feet) and to present the hexagonal architecture / the projects](SOR-in-a-nutshell)__.
+I took me few days (of delay) since I could only work on it during the transports (metro, train,...) and few early mornings. The most important thing was to move out our Market naive implementation into another project. 
+
+To help you to grasp what the SOR is and how its Hexagonal Architecture articulates I also draw some sketches to present __[what the SOR is (25,000 feet) and to present the hexagonal architecture / the projects](SOR-in-a-nutshell)__.
 
 Before someone is telling me: 
 ![xkcd](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/duty_calls.png)
@@ -21,7 +23,7 @@ I'd like to add few...
 
 + Watch only the CSharp code since the FSharp version is even younger
 
-Ok. That being said, you can start having a look at the code. I strongly recommend you to start by watching the [SorAcceptanceTests](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Tests/SorAcceptanceTests.cs)
+Ok. That being said, we can now having a look at the code. I strongly recommend you to start by watching the [SorAcceptanceTests](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Tests/SorAcceptanceTests.cs)
 
 Hope this will clarify what Hexagonal Architecture is and how it articulates.
 
