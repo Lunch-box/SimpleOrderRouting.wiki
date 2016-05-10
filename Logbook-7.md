@@ -3,9 +3,9 @@
 __*A Logbook entry written by [@tpierrain](https://twitter.com/tpierrain)*__
 
 ## My refactoring journey towards Hexagonal Architecture
-After [few debates on twitter](https://twitter.com/Alex_Victoor/status/723171620043513856) and __[a blog post to clarify why Hexagonal Architecture != Layers](http://tpierrain.blogspot.fr/2016/04/hexagonal-layers.html)__ in my opinion, I decided to show an example of code to the community in order to continue the discussion. Since I'm not allowed to push some code outside my company, I started to reawaken the __[#SORLunchBox pet project](./Home)__ to make it hexagonal.
+After [few debates on twitter](https://twitter.com/Alex_Victoor/status/723171620043513856) and __[a blog post to clarify why Hexagonal Architecture != Layers](http://tpierrain.blogspot.fr/2016/04/hexagonal-layers.html)__ (in my opinion), I decided to show an example of code to the community in order to continue the discussion. Since I'm not allowed to push some code outside my company, I started to reawaken the __[#SORLunchBox pet project](./Home)__ to make it hexagonal.
 
-I took me few days (of delay) since I could only work on it during the transports (metro, train,...) and few early mornings. The most important task was to move out our *Market* naive implementation into another project (with a new name: ApiMarketGateway). 
+I took me few days (of delay) since I could only work on it during the transports (metro, train,...) and few early mornings. The most important task for me those days was to externalize our *[Market](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/OtherTeam.StandardizedMarketGatewayAPI/ApiMarketGateway.cs)* naive implementation from the Domain (because of the previous YAGNI) to another *third party* infrastructure project.
 
 To help you to grasp what the Smart Routing System (SOR) is and how its Hexagonal Architecture articulates for it, I also draw __[some sketches](SOR-in-a-nutshell)__.
 
@@ -17,7 +17,7 @@ I'd like to add few...
 ## Disclaimers:
 + The #SORlunchbox project is quite young and immature implementation (it's just a beginning). As of today:
  + It support 1 financial instrument only (implicit within the code ;-(
- + Even if it's event driven, the code is mainly synchronous ;-(next step will be to make it reactive and thus asynchronous)
+ + Even if it's event driven, the code is synchronous today. This is because we are still on the [Journey 1](https://github.com/Lunch-box/SimpleOrderRouting/wiki#our-journeys). The goal of this pet project is to compare various reactive programming approaches (see Journey2)
  + There are many missing opportunities to use proper 'DDD' Value types (i.e. to replace all the *decimal prices* (primitive obsession) with an Amount *Value type* embedding the currency for instance)
  + ...
 
