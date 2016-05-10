@@ -25,7 +25,7 @@ I'd like to add few...
 
 ## The code
 
-Ok. That being said, we can now having a look at the code. To focus on the hexagonal architecture specificity, I recommend you to start by watching:
+Ok. That being said, we can now have a look at the code. To focus on the hexagonal architecture specificity, I recommend you to start by watching:
 
 + __[SorAcceptanceTests](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Tests/SorAcceptanceTests.cs)__
 + __[CompositionRootHelper](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Infra/CompositionRootHelper.cs)__
