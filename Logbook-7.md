@@ -17,7 +17,7 @@ I'd like to add few...
 ## Disclaimers:
 + The #SORlunchbox project is quite young and immature implementation (it's just a beginning). As of today:
  + It support 1 financial instrument only (implicit within the code ;-(
- + Even if it's event driven, the code is synchronous today ;-( This is because we are still on the [Journey 1](https://github.com/Lunch-box/SimpleOrderRouting/wiki#our-journeys). The goal of this pet project is to compare various reactive programming approaches (see Journey2)
+ + Even if it's event driven, the code is synchronous today ;-( This is because we are still on the [Journey 1](https://github.com/Lunch-box/SimpleOrderRouting/wiki#our-journeys). The goal of this pet project is to compare various reactive programming approaches (see [Journey2](https://github.com/Lunch-box/SimpleOrderRouting/wiki#our-journeys))
  + There are many missing opportunities to use proper 'DDD' Value types (i.e. to replace all the *decimal prices* (primitive obsession) with an Amount *Value type* embedding the currency for instance)
  + ...
 
