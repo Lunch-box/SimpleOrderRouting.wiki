@@ -3,7 +3,7 @@
 __*A Logbook entry written by [@tpierrain](https://twitter.com/tpierrain)*__
 
 ## My refactoring journey towards Hexagonal Architecture
-After few debates on twitter and __[a blog post to clarify why Hexagonal Architecture != Layers](http://tpierrain.blogspot.fr/2016/04/hexagonal-layers.html)__ in my opinion, I decided to show an example of code to the community in order to continue the discussion. Since I'm not allowed to push some code outside my company, I started to reawaken the #SORLunchBox pet project to make it hexagonal.
+After few debates on twitter and __[a blog post to clarify why Hexagonal Architecture != Layers](http://tpierrain.blogspot.fr/2016/04/hexagonal-layers.html)__ in my opinion, I decided to show an example of code to the community in order to continue the discussion. Since I'm not allowed to push some code outside my company, I started to reawaken the [#SORLunchBox pet project](./Home) to make it hexagonal.
 
 I took me few days (of delay) since I could only work on it during the transports (metro, train,...) and few early mornings. The most important thing was to move out our Market naive implementation into another project. 
 
