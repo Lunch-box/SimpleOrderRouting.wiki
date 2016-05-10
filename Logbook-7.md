@@ -7,9 +7,9 @@ After few debates on twitter and __[a blog post to clarify why Hexagonal Archite
 
 I took me few days (of delay) since I could only work on it during the transports (metro, train,...) and few early mornings. The most important task was to move out our *Market* naive implementation into another project (with a new name: ApiMarketGateway). 
 
-To help you to grasp what the SOR is and how its Hexagonal Architecture articulates I also draw some sketches to present __[what the SOR is (25,000 feet) and to present the hexagonal architecture / the projects](SOR-in-a-nutshell)__.
+To help you to grasp what the Smart Routing System (SOR) is and how its Hexagonal Architecture articulates for it, I also draw __[some sketches](SOR-in-a-nutshell)__.
 
-Before someone is telling me: 
+And before someone is telling me: 
 ![xkcd](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/duty_calls.png)
 
 I'd like to add few...
@@ -23,7 +23,9 @@ I'd like to add few...
 
 + Watch only the CSharp code since the FSharp version is even younger
 
-Ok. That being said, we can now having a look at the code. To have a look at the hexagonal architecture specificities, I recommend you to start by watching:
+## The code
+
+Ok. That being said, we can now having a look at the code. To focus on the hexagonal architecture specificity, I recommend you to start by watching:
 
 + __[SorAcceptanceTests](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Tests/SorAcceptanceTests.cs)__
 + __[CompositionRootHelper](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Infra/CompositionRootHelper.cs)__
