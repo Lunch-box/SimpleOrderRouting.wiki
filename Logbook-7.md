@@ -5,7 +5,7 @@ __*A Logbook entry written by [@tpierrain](https://twitter.com/tpierrain)*__
 ## My refactoring journey towards Hexagonal Architecture
 After few debates on twitter and __[a blog post to clarify why Hexagonal Architecture != Layers](http://tpierrain.blogspot.fr/2016/04/hexagonal-layers.html)__ in my opinion, I decided to show an example of code to the community in order to continue the discussion. Since I'm not allowed to push some code outside my company, I started to reawaken the [#SORLunchBox pet project](./Home) to make it hexagonal.
 
-I took me few days (of delay) since I could only work on it during the transports (metro, train,...) and few early mornings. The most important thing was to move out our Market naive implementation into another project. 
+I took me few days (of delay) since I could only work on it during the transports (metro, train,...) and few early mornings. The most important task was to move out our *Market* naive implementation into another project (with a new name: ApiMarketGateway). 
 
 To help you to grasp what the SOR is and how its Hexagonal Architecture articulates I also draw some sketches to present __[what the SOR is (25,000 feet) and to present the hexagonal architecture / the projects](SOR-in-a-nutshell)__.
 
@@ -23,7 +23,11 @@ I'd like to add few...
 
 + Watch only the CSharp code since the FSharp version is even younger
 
-Ok. That being said, we can now having a look at the code. I strongly recommend you to start by watching the __[SorAcceptanceTests](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Tests/SorAcceptanceTests.cs)__
+Ok. That being said, we can now having a look at the code. To have a look at the hexagonal architecture specificities, I recommend you to start by watching:
+
++ __[SorAcceptanceTests](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Tests/SorAcceptanceTests.cs)__
++ __[CompositionRootHelper](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Infra/CompositionRootHelper.cs)__
++ and the number of projects within the solution (__Domain, Infra, Tests__, Console & fake thirdparty for market connection)
 
 Hope this will clarify what Hexagonal Architecture is and how it articulates.
 
