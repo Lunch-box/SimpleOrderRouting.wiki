@@ -29,7 +29,7 @@ Ok. That being said, we can now have a look at the code. To focus on the hexagon
 
 + __[SorAcceptanceTests](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Tests/SorAcceptanceTests.cs)__
 + __[CompositionRootHelper](https://github.com/Lunch-box/SimpleOrderRouting/blob/master/CSharp/SimpleOrderRouting.Infra/CompositionRootHelper.cs)__
-+ and the number of projects within the solution (__Domain, Infra, Tests__, Console & fake thirdparty for market connection)
++ __[and the number of projects within the solution](https://github.com/Lunch-box/SimpleOrderRouting/tree/master/CSharp) (__Domain, Infra, Tests__, Console & fake thirdparty for market connection)
 
 Hope this will clarify what Hexagonal Architecture is and how it articulates.
 
