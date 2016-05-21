@@ -10,6 +10,8 @@ I took me few days (of delay) since I could only work on it during the transport
 To help you to grasp what the Smart Routing System (SOR) is and how its Hexagonal Architecture articulates for it, I also draw __[some sketches](SOR-in-a-nutshell)__.
 
 And before someone is telling me: 
+
+
 ![xkcd](https://raw.githubusercontent.com/Lunch-box/SimpleOrderRouting/master/images/duty_calls.png)
 
 I'd like to add few...
